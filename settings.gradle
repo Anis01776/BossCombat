@@ -1,7 +1,8 @@
 rootProject.name = 'racine4f5'
 
-
-include 'dep01'
+include('mon_projet01')
+include('dep01')
+include('pong01')    
 
 
 
