@@ -1,0 +1,6 @@
+plugins {
+    id 'ntro-project'
+}
+
+ntroProject.appClass = "depart.AppDepart"
+

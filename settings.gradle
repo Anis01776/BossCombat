@@ -3,7 +3,8 @@ rootProject.name = 'racine4f5'
 include('mon_projet01')
 include('dep01')
 include('pong01')    
-
+include('dep02')
+include('dep02_extra01')
 
 
 
