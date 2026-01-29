@@ -2,4 +2,4 @@ plugins {
     id 'ntro-project'
 }
 
-ntroProject.appClass = "mon_projet.AppMonProjet" 
+ntroProject.appClass = "JeuDeBosses.AppJeu" 

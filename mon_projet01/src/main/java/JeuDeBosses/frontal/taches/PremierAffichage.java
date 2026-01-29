@@ -1,4 +1,4 @@
-package mon_projet.frontal.taches;
+package JeuDeBosses.frontal.taches;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
