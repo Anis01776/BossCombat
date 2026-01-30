@@ -1,0 +1,7 @@
+plugins {
+    id 'ntro-project'
+}
+
+ntroProject.appClass = "pong.AppPong"
+ntroProject.languages = ["fr","en"]
+
