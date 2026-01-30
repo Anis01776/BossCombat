@@ -1,0 +1,329 @@
+#conteneur-racine {
+    -fx-font-size:14px;
+}
+
+.conteneur {
+    -fx-border-color: black;
+    -fx-border-width: 0.05em;
+    -fx-padding:0.5em;
+}
+
+.v {
+    -fx-background-color:white;
+    -fx-background-image:url("/images/v.png");
+    -fx-effect: innershadow(gaussian, gray, 5, 0.8, 0em,0em);
+}
+
+.h {
+    -fx-background-color: white;
+    -fx-background-image:url("/images/h.png");
+    -fx-effect: innershadow(gaussian, gray, 5, 0.8, 0em,0em);
+}
+
+.top-left {
+    -fx-alignment: top-left;
+}
+
+
+.top-center{
+    -fx-alignment: top-center;
+}
+
+.top-right{
+    -fx-alignment: top-right;
+}
+
+.center-left{
+    -fx-alignment: center-left;
+}
+
+.center{
+    -fx-alignment: center;
+}
+
+.center-right{
+    -fx-alignment: center-right;
+}
+
+.bottom-left{
+    -fx-alignment: bottom-left;
+}
+
+.bottom-center{
+    -fx-alignment: bottom-center;
+}
+
+.bottom-right{
+    -fx-alignment: bottom-right;
+}
+
+.baseline-left{
+    -fx-alignment: baseline-left;
+}
+
+.baseline-center {
+    -fx-alignment: baseline-center;
+}
+
+.baseline-right {
+    -fx-alignment: baseline-right;
+}
+
+.espacement {
+    -fx-background-color:rgba(255,0,0,0.1);
+    -fx-background-insets:0.5em;
+}
+
+.petit {
+    -fx-min-height:2em;
+    -fx-min-width:2em;
+}
+
+.moyen {
+    -fx-min-height:4em;
+    -fx-min-width:4em;
+}
+
+Label {
+    -fx-background-color:white;
+    -fx-border-color: black;
+    -fx-border-width: 0.1em;
+    -fx-padding:1em;
+    -fx-font-size:2em;
+}
+
+Button {
+    -fx-font-size: 1.5em;
+}
+
+Button:pressed {
+    -fx-scale-x:0.9;
+    -fx-scale-y:0.9;
+    -fx-rotate:5;
+}
+
+.canvas {
+    -fx-background-color:lightgray;
+}
+
+.valeur {
+}
+
+
+.green {
+    -fx-background-color:
+        linear-gradient(#f0ff35, #a9ff00),
+        radial-gradient(center 50% -40%, radius 200%, #b8ee36 45%, #80c800 50%);
+    -fx-background-radius: 6, 5;
+    -fx-background-insets: 0, 1;
+    -fx-effect: dropshadow( three-pass-box , rgba(0,0,0,0.4) , 5, 0.0 , 0 , 1 );
+    -fx-text-fill: #395306;
+}
+
+
+
+.round-red {
+    -fx-background-color: linear-gradient(#ff5400, #be1d00);
+    -fx-background-radius: 30;
+    -fx-background-insets: 0;
+    -fx-text-fill: white;
+}
+
+
+.combo-box {
+    -fx-background-color: 
+        #c3c4c4,
+        linear-gradient(#d6d6d6 50%, white 100%),
+        radial-gradient(center 50% -40%, radius 200%, #e6e6e6 45%, rgba(230,230,230,0) 50%);
+    -fx-background-radius: 30;
+    -fx-background-insets: 0,1,1;
+    -fx-text-fill: black;
+    -fx-effect: dropshadow( three-pass-box , rgba(0,0,0,0.6) , 3, 0.0 , 0 , 1 );
+
+    -fx-font-size:2.5em;
+}
+
+
+.combo-box .arrow {
+
+    -fx-background-color: gray;
+
+    -fx-effect: dropshadow(gaussian, lightblue , 4, 0.5 , 2, 4);
+
+}
+
+
+.combo-box-popup {
+    -fx-background-color: blue;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: blue;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: transparent;
+    -fx-background-insets: 50px;
+}
+
+ .combo-box-popup .list-view .list-cell {
+    -fx-background-color: 
+        #c3c4c4,
+        linear-gradient(#d6d6d6 50%, white 100%),
+        radial-gradient(center 50% -40%, radius 200%, #e6e6e6 45%, rgba(230,230,230,0) 50%);
+    -fx-background-radius: 30;
+    -fx-background-insets: 0,1,1;
+    -fx-text-fill: black;
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: 
+        #c3c4c4,
+        linear-gradient(#d6d6d6 50%, yellow 100%),
+        radial-gradient(center 50% -40%, radius 200%, #e6e6e6 45%, rgba(230,230,230,0) 50%);
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: 
+        #c3c4c4,
+        linear-gradient(#d6d6d6 50%, lightblue 100%),
+        radial-gradient(center 50% -40%, radius 200%, #e6e6e6 45%, rgba(230,230,230,0) 50%);
+}
+
+
+
+.ipad-grey {
+    -fx-background-color: 
+        linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),
+        linear-gradient(#020b02, #3a3a3a),
+        linear-gradient(#b9b9b9 0%, #c2c2c2 20%, #afafaf 80%, #c8c8c8 100%),
+        linear-gradient(#f5f5f5 0%, #dbdbdb 50%, #cacaca 51%, #d7d7d7 100%);
+    -fx-background-insets: 0,1,4,5;
+    -fx-background-radius: 9,8,5,4;
+    -fx-padding: 15 30 15 30;
+    -fx-font-family: "Helvetica";
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-effect: dropshadow( three-pass-box , rgba(255,255,255,0.2) , 1, 0.0 , 0 , 1);
+}
+
+.ipad-grey Text {
+    -fx-effect: dropshadow( one-pass-box , white , 0, 0.0 , 0 , 1 );
+}
+
+.check-box:selected {
+
+    -fx-scale-x:1.5;
+    -fx-scale-y:1.5;
+
+
+    -fx-background-color: 
+        linear-gradient(lightblue 10%, 
+                        grey 20%, 
+                        lightblue 30%, 
+                        grey 40%, 
+                        lightblue 50%, 
+                        grey 60%, 
+                        lightblue 70%, 
+                        grey 80%, 
+                        lightblue 90%, 
+                        grey 100%);
+    -fx-background-insets: 0,1,4,5;
+}
+
+.rich-blue {
+    -fx-background-color: 
+        #000000,
+        linear-gradient(#7ebcea, #2f4b8f),
+        linear-gradient(#426ab7, #263e75),
+        linear-gradient(#395cab, #223768);
+    -fx-background-insets: 0,1,2,3;
+    -fx-background-radius: 3,2,2,2;
+    -fx-padding: 12 30 12 30;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+.rich-blue Text {
+    -fx-effect: dropshadow( one-pass-box , rgba(0,0,0,0.8) , 0, 0.0 , 0 , 1);
+}
+
+
+.iphone-toolbar {
+    -fx-background-color: linear-gradient(#98a8bd 0%, #8195af 25%, #6d86a4 100%);
+}
+
+.iphone {
+    -fx-background-color: 
+        #a6b5c9,
+        linear-gradient(#303842 0%, #3e5577 20%, #375074 100%),
+        linear-gradient(#768aa5 0%, #849cbb 5%, #5877a2 50%, #486a9a 51%, #4a6c9b 100%);
+    -fx-background-insets: 0 0 -1 0,0,1;
+    -fx-background-radius: 5,5,4;
+    -fx-padding: 7 30 7 30;
+    -fx-text-fill: #242d35;
+    -fx-font-family: "Helvetica";
+    -fx-font-size: 12px;
+    -fx-text-fill: white;
+}
+
+.iphone Text {
+    -fx-effect: dropshadow( one-pass-box , rgba(0,0,0,0.8) , 0, 0.0 , 0 , -1 );
+}
+
+.windows7-default {
+    -fx-background-color: 
+        #3c7fb1,
+        linear-gradient(#fafdfe, #e8f5fc),
+        linear-gradient(#eaf6fd 0%, #d9f0fc 49%, #bee6fd 50%, #a7d9f5 100%);
+    -fx-background-insets: 0,1,2;
+    -fx-background-radius: 3,2,1;
+    -fx-padding: 3 30 3 30;
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+}
+
+.scroll-bar {
+   -fx-background-color: transparent;
+   -fx-border-color: transparent;
+}
+
+.scroll-bar .track {
+   -fx-background-color: derive(black, 75%);
+   -fx-border-color: transparent;
+   -fx-background-radius: 0.6em;
+}
+
+.scroll-bar .thumb {
+    -fx-padding: 0.6em 1.15em 1.15em 1.15em;
+    -fx-background-insets: 0,0 0 0.4em 0, 0 0 0.45em 0, 0 0 0.5em 0;
+    -fx-background-radius: 0.6em;
+    -fx-background-color: 
+        linear-gradient(from 0% 93% to 0% 100%, #a34313 0%, #903b12 100%),
+        #9d4024,
+        #d86e3a,
+        radial-gradient(center 50% 50%, radius 100%, #d86e3a, #c54e2c);
+    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 0.3em,0,0, 0.08em);
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button,
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape : " ";    
+    -fx-visibility: hidden;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color:transparent;
+    -fx-background:transparent;
+}
+
+.scroll-pane {
+    -fx-background-color:transparent;
+    -fx-background:transparent;
+    -fx-hbar-policy:never;
+}
+
+

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.* ?>
+<?import javafx.scene.control.* ?>
+<?import javafx.collections.FXCollections ?>
+<?import java.lang.String ?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+    fx:controller="depart.frontal.vues.VueA" 
+    styleClass="conteneur,center">
+
+    <ScrollPane fitToWidth="true">
+
+        <HBox styleClass="conteneur,h,center">
+
+            <Pane styleClass="espacement,moyen"/>
+
+            <VBox styleClass="conteneur,v,center">
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <Label styleClass="green"
+                       text="%texteA" />
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <Button styleClass="round-red" 
+                        text="%texteB" />
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <ComboBox>
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="A"/>
+                            <String fx:value="B"/>
+                            <String fx:value="C"/>
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <HBox styleClass="conteneur,h,center">
+
+                    <Pane styleClass="espacement,moyen"/>
+
+                    <CheckBox styleClass="ipad-grey" />
+
+                    <Pane styleClass="espacement,moyen"/>
+
+                    <CheckBox styleClass="ipad-grey" />
+
+                    <Pane styleClass="espacement,moyen"/>
+
+                    <CheckBox styleClass="ipad-grey" />
+
+                    <Pane styleClass="espacement,moyen"/>
+
+                </HBox>
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <ProgressIndicator />
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <Spinner styleClass="rich-blue" />
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <ColorPicker styleClass="iphone" />
+
+                <Pane styleClass="espacement,moyen"/>
+
+                <Slider styleClass="windows7-default"/>
+
+                <Pane styleClass="espacement,moyen"/>
+
+            </VBox>
+
+            <Pane styleClass="espacement,moyen"/>
+
+        </HBox>
+
+    </ScrollPane>
+
+</StackPane>

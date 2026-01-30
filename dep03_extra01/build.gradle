@@ -1,0 +1,7 @@
+plugins {
+    id 'ntro-project'
+}
+
+ntroProject.appClass = "depart.AppDepart"
+ntroProject.languages = ["fr","en","es"]
+

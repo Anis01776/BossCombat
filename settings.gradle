@@ -6,7 +6,12 @@ include('pong01')
 include('dep02')
 include('dep02_extra01')
 include('pong02')
-
+include ('dep03')
+include ('dep03_extra01')
+include ('dep03_extra02')
+include ('dep03_extra03')
+include ('dep03_extra04')
+include ('dep03_extra05')
 
 
 buildscript {
