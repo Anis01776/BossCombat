@@ -1,0 +1,27 @@
+{
+  "_C": "ModeleA",
+  "valeurs": [
+    {
+      "_C": "ValeurA",
+      "attrB": 28,
+      "attrA": "str06"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 19,
+      "attrA": "str05"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 10,
+      "attrA": "str03"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 18,
+      "attrA": "str05"
+    }
+  ],
+  "attrB": 3.33,
+  "attrA": true
+}

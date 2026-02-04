@@ -1,0 +1,104 @@
+#conteneur-racine {
+    -fx-font-size:14px;
+}
+
+.conteneur {
+    -fx-border-color: black;
+    -fx-border-width: 0.05em;
+    -fx-padding:0.5em;
+}
+
+.v {
+    -fx-background-color:white;
+    -fx-background-image:url("/images/v.png");
+    -fx-effect: innershadow(gaussian, gray, 5, 0.8, 0em,0em);
+}
+
+.h {
+    -fx-background-color: white;
+    -fx-background-image:url("/images/h.png");
+    -fx-effect: innershadow(gaussian, gray, 5, 0.8, 0em,0em);
+}
+
+.top-left {
+    -fx-alignment: top-left;
+}
+
+
+.top-center{
+    -fx-alignment: top-center;
+}
+
+.top-right{
+    -fx-alignment: top-right;
+}
+
+.center-left{
+    -fx-alignment: center-left;
+}
+
+.center{
+    -fx-alignment: center;
+}
+
+.center-right{
+    -fx-alignment: center-right;
+}
+
+.bottom-left{
+    -fx-alignment: bottom-left;
+}
+
+.bottom-center{
+    -fx-alignment: bottom-center;
+}
+
+.bottom-right{
+    -fx-alignment: bottom-right;
+}
+
+.baseline-left{
+    -fx-alignment: baseline-left;
+}
+
+.baseline-center {
+    -fx-alignment: baseline-center;
+}
+
+.baseline-right {
+    -fx-alignment: baseline-right;
+}
+
+.espacement {
+    -fx-background-color:rgba(255,0,0,0.1);
+    -fx-background-insets:0.5em;
+}
+
+.petit {
+    -fx-min-height:2em;
+    -fx-min-width:2em;
+}
+
+.moyen {
+    -fx-min-height:4em;
+    -fx-min-width:4em;
+}
+
+Label {
+    -fx-background-color:white;
+    -fx-border-color: black;
+    -fx-border-width: 0.1em;
+    -fx-padding:1em;
+    -fx-font-size:2em;
+}
+
+Button, .combo-box {
+    -fx-font-size: 1.5em;
+}
+
+.canvas {
+    -fx-background-color:lightgray;
+}
+
+.valeur {
+}
