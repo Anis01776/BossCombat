@@ -1,14 +1,14 @@
-package JeuDeBosses.frontal;
+package jeu_de_bosses.frontal;
 
-import JeuDeBosses.frontal.taches.CreerVues;
-import JeuDeBosses.frontal.taches.PremierAffichage;
-import JeuDeBosses.frontal.vues.ChoixClasse;
 import ca.ntro.app.Ntro;
 import ca.ntro.app.events.EventRegistrar;
 import ca.ntro.app.frontend.FrontendFx;
 import ca.ntro.app.frontend.ViewRegistrarFx;
 import ca.ntro.app.session.SessionRegistrar;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
+import jeu_de_bosses.frontal.taches.CreerVues;
+import jeu_de_bosses.frontal.taches.PremierAffichage;
+import jeu_de_bosses.frontal.vues.VueChoixClasse;
 
 // 
 public class FrontalProjet implements FrontendFx {
@@ -36,8 +36,8 @@ public class FrontalProjet implements FrontendFx {
                 "/traductions/fr.properties");
         registrar.registerTranslations(Ntro.buildLocale("en"),
                 "/traductions/en.properties");
-        registrar.registerView(ChoixClasse.class, "/vues/file_attente.fxml");
-        registrar.registerStylesheet("/styles/pages1.css");
+        registrar.registerView(VueChoixClasse.class, "/vues/choix_classe.fxml");
+        registrar.registerStylesheet("/styles/dev.css");
 
     }
 

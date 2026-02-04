@@ -1,6 +1,6 @@
 rootProject.name = 'racine4f5'
 
-include('jeuDeBosses')
+include('jeu_de_bosses')
 include('dep01')
 include('pong01')    
 include('dep02')
