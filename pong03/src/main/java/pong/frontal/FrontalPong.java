@@ -39,5 +39,5 @@ public class FrontalPong implements FrontendFx {
 		CreerVues.creerTaches(tasks);
 		PremierAffichage.creerTaches(tasks);
 	}
-
+	
 }

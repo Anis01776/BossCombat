@@ -12,7 +12,7 @@ include ('dep03_extra02')
 include ('dep03_extra03')
 include ('dep03_extra04')
 include ('dep03_extra05')
-include('pong03')
+include ('pong03')
 
 buildscript {
     repositories {

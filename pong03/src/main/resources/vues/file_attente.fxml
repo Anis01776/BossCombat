@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.layout.* ?>
-<?import javafx.scene.control.* ?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
 
 <VBox xmlns:fx="http://javafx.com/fxml"
-    fx:controller="pong.frontal.vues.VueFileAttente" 
-    styleClass="conteneur,v,center">
+      fx:controller="pong.frontal.vues.VueFileAttente"
+      styleClass="conteneur v center">
 
-    <Pane styleClass="espacement,petit"/>
+    <Pane styleClass="espacement petit"/>
 
-    <Button text="%ajouter" />
+    <Button text="%ajouter"/>
 
-    <Pane styleClass="espacement,petit"/>   
+    <Pane styleClass="espacement petit"/>
 
-    <Label text="%tmp" /> 
+    <Label text="%tmp"/>
 
-    <Pane styleClass="espacement,petit"/>
+    <Pane styleClass="espacement petit"/>
 
 </VBox>

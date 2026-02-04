@@ -3,3 +3,4 @@ plugins {
 }
 
 ntroProject.appClass = "JeuDeBosses.AppJeu" 
+ntroProject.languages = ["fr","en"]

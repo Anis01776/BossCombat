@@ -1,6 +1,9 @@
 package JeuDeBosses.frontal;
 
+import JeuDeBosses.frontal.taches.CreerVues;
 import JeuDeBosses.frontal.taches.PremierAffichage;
+import JeuDeBosses.frontal.vues.VueFileAttente;
+import ca.ntro.app.Ntro;
 import ca.ntro.app.events.EventRegistrar;
 import ca.ntro.app.frontend.FrontendFx;
 import ca.ntro.app.frontend.ViewRegistrarFx;
@@ -12,6 +15,7 @@ public class FrontalProjet implements FrontendFx {
 
     @Override
     public void createTasks(FrontendTasks tasks) {
+        CreerVues.CreerTaches(tasks);
         PremierAffichage.creerTaches(tasks);
     }
 
@@ -27,6 +31,13 @@ public class FrontalProjet implements FrontendFx {
 
     @Override
     public void registerViews(ViewRegistrarFx registrar) {
+        registrar.registerDefaultLocale(Ntro.buildLocale("fr"));
+        registrar.registerTranslations(Ntro.buildLocale("fr"),
+                "/traductions/fr.properties");
+        registrar.registerTranslations(Ntro.buildLocale("en"),
+                "/traductions/en.properties");
+        registrar.registerView(VueFileAttente.class, "/vues/file_attente.fxml");
+        registrar.registerStylesheet("/styles/pages1.css");
 
     }
 
