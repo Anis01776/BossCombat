@@ -2,7 +2,7 @@ package JeuDeBosses.frontal;
 
 import JeuDeBosses.frontal.taches.CreerVues;
 import JeuDeBosses.frontal.taches.PremierAffichage;
-import JeuDeBosses.frontal.vues.VueFileAttente;
+import JeuDeBosses.frontal.vues.ChoixClasse;
 import ca.ntro.app.Ntro;
 import ca.ntro.app.events.EventRegistrar;
 import ca.ntro.app.frontend.FrontendFx;
@@ -36,7 +36,7 @@ public class FrontalProjet implements FrontendFx {
                 "/traductions/fr.properties");
         registrar.registerTranslations(Ntro.buildLocale("en"),
                 "/traductions/en.properties");
-        registrar.registerView(VueFileAttente.class, "/vues/file_attente.fxml");
+        registrar.registerView(ChoixClasse.class, "/vues/file_attente.fxml");
         registrar.registerStylesheet("/styles/pages1.css");
 
     }

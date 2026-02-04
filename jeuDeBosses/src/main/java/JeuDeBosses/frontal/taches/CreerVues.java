@@ -3,7 +3,7 @@ package JeuDeBosses.frontal.taches;
 import static ca.ntro.app.tasks.frontend.FrontendTasks.viewLoader;
 import static ca.ntro.app.tasks.frontend.FrontendTasks.viewLoaders;
 
-import JeuDeBosses.frontal.vues.VueFileAttente;
+import JeuDeBosses.frontal.vues.ChoixClasse;
 import ca.ntro.app.frontend.ViewLoader;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
@@ -13,16 +13,16 @@ public class CreerVues {
         tasks.taskGroup("CreerVues")
                 .waitsFor(viewLoaders())
                 .contains(subTasks -> {
-                    tacheA(subTasks);
+                    creerChoixClasse(subTasks);
                 });
     }
 
-    public static void tacheA(FrontendTasks subTasks) {
-        subTasks.task(create(VueFileAttente.class))
-                .waitsFor(viewLoader(VueFileAttente.class))
+    public static void creerChoixClasse(FrontendTasks subTasks) {
+        subTasks.task(create(ChoixClasse.class))
+                .waitsFor(viewLoader(ChoixClasse.class))
                 .executesAndReturnsValue(inputs -> {
-                    ViewLoader<VueFileAttente> viewLoader = inputs.get(viewLoader(VueFileAttente.class));
-                    VueFileAttente vueFileAttente = viewLoader.createView();
+                    ViewLoader<ChoixClasse> viewLoader = inputs.get(viewLoader(ChoixClasse.class));
+                    ChoixClasse vueFileAttente = viewLoader.createView();
                     return vueFileAttente;
 
                 });

@@ -5,19 +5,19 @@ import javafx.stage.Window;
 
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
 
-import JeuDeBosses.frontal.vues.VueFileAttente;
+import JeuDeBosses.frontal.vues.ChoixClasse;
 
 public class PremierAffichage {
 
     public static void creerTaches(FrontendTasks tasks) {
-        tasks.taskGroup("Titre").waitsFor("CreerVues").contains(subTasks -> {
-            installerVueFileAttente(subTasks);
+        tasks.taskGroup("PremierAffichage").waitsFor("CreerVues").contains(subTasks -> {
+            installerChoixClasse(subTasks);
             premierAffichage(subTasks);
         });
     }
 
     private static void premierAffichage(FrontendTasks tasks) {
-        tasks.task("Fenetre").waitsFor(window()).executes(inputs -> {
+        tasks.task("premierAffichage").waitsFor(window()).executes(inputs -> {
             var fenetre = inputs.get(window());
             fenetre.setTitle("Jeu de Boss");
             fenetre.fullscreen(true);
@@ -26,12 +26,12 @@ public class PremierAffichage {
 
     }
 
-    private static void installerVueFileAttente(FrontendTasks subTasks){
-        subTasks.task("installerVueFileAttente").waitsFor(window()).waitsFor(created(VueFileAttente.class)).executes( inputs -> {
+    private static void installerChoixClasse(FrontendTasks subTasks) {
+        subTasks.task("choixClasse").waitsFor(window()).waitsFor(created(ChoixClasse.class)).executes(inputs -> {
 
-            VueFileAttente vueFileAttente = inputs.get(created(VueFileAttente.class));
+            ChoixClasse choixClasse = inputs.get(created(ChoixClasse.class));
             var fenetre = inputs.get(window());
-            fenetre.installRootView(vueFileAttente);
+            fenetre.installRootView(choixClasse);
         });
     }
 }

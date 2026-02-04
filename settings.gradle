@@ -1,6 +1,6 @@
 rootProject.name = 'racine4f5'
 
-include('mon_projet01')
+include('jeuDeBosses')
 include('dep01')
 include('pong01')    
 include('dep02')
@@ -19,6 +19,7 @@ include ('dep04_extra02')
 include ('dep04_extra03')
 include ('dep04_extra04')
 include ('dep04_extra05')
+include ('pong04')
 
 buildscript {
     repositories {
