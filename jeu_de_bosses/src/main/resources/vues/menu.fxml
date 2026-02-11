@@ -4,7 +4,7 @@
 <?import javafx.scene.control.*?>
 
 <VBox xmlns:fx="http://javafx.com/fxml"
-  fx:controller="jeu_de_bosses.frontal.vues.VueChoixClasse"
+  fx:controller="jeu_de_bosses.frontal.vues.VueMenu"
   spacing="20"
   alignment="CENTER">
 

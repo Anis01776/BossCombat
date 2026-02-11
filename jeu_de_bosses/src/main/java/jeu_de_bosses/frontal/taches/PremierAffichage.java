@@ -2,7 +2,7 @@ package jeu_de_bosses.frontal.taches;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import javafx.stage.Window;
-import jeu_de_bosses.frontal.vues.VueChoixClasse;
+import jeu_de_bosses.frontal.vues.VueMenu;
 
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
 
@@ -10,7 +10,7 @@ public class PremierAffichage {
 
     public static void creerTaches(FrontendTasks tasks) {
         tasks.taskGroup("PremierAffichage").waitsFor("CreerVues").contains(subTasks -> {
-            installerVueChoixClasse(subTasks);
+            installerVueMenu(subTasks);
             premierAffichage(subTasks);
         });
     }
@@ -25,10 +25,10 @@ public class PremierAffichage {
 
     }
 
-    private static void installerVueChoixClasse(FrontendTasks subTasks) {
-        subTasks.task("installerVueChoixClasse").waitsFor(window()).waitsFor(created(VueChoixClasse.class)).executes(inputs -> {
+    private static void installerVueMenu(FrontendTasks subTasks) {
+        subTasks.task("installerVueMenu").waitsFor(window()).waitsFor(created(VueMenu.class)).executes(inputs -> {
 
-            VueChoixClasse choixClasse = inputs.get(created(VueChoixClasse.class));
+            VueMenu choixClasse = inputs.get(created(VueMenu.class));
             var fenetre = inputs.get(window());
             fenetre.installRootView(choixClasse);
         });

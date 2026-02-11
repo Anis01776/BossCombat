@@ -18,3 +18,39 @@
 .bouton:pressed {
     -fx-font-size: 15px;
 }
+.footer-section {
+    -fx-padding: 40 0 60 0;
+}
+
+.back-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c9b896;
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+    -fx-padding: 12 40 12 40;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(201, 184, 150, 0.3);
+    -fx-border-width: 1;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
+    -fx-font-family: "Serif", serif;
+    -fx-letter-spacing: 2px;
+    -fx-min-width: 200px;
+}
+
+.back-button:hover {
+    -fx-background-color: rgba(40, 30, 20, 0.4);
+    -fx-text-fill: #ffffff;
+    -fx-border-color: rgba(201, 184, 150, 0.6);
+}
+
+.back-button:pressed {
+    -fx-background-color: rgba(50, 40, 30, 0.6);
+    -fx-text-fill: #d4af37;
+    -fx-border-color: #c9b896;
+}
+
+.back-button:focused {
+    -fx-border-color: rgba(201, 184, 150, 0.4);
+    -fx-background-color: transparent;
+}

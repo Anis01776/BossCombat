@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="jeu_de_bosses.frontal.vues.VueMenu"
+            styleClass="root"
+            prefWidth="1920" prefHeight="1080">
+    
+    <!-- Titre en haut -->
+    <top>
+        <VBox alignment="CENTER" styleClass="header-section">
+            <Label fx:id="titleLabel" styleClass="page-title" text="CHANGER DE CLASSE"/>
+        </VBox>
+    </top>
+    
+    <!-- Contenu central (vide pour l'instant, vous pouvez ajouter vos éléments ici) -->
+    <center>
+        <VBox alignment="CENTER" spacing="20" styleClass="content-section">
+            <Label styleClass="placeholder-text" text="Sélectionnez votre classe..."/>
+            <!-- Ajoutez ici vos boutons de classes, images, etc. -->
+        </VBox>
+    </center>
+    
+    <!-- Bouton Retour en bas -->
+    <bottom>
+        <HBox alignment="CENTER" styleClass="footer-section">
+            <Button fx:id="backButton" styleClass="back-button" text="RETOUR"/>
+        </HBox>
+    </bottom>
+    
+</BorderPane>

@@ -8,7 +8,7 @@ import ca.ntro.app.session.SessionRegistrar;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import jeu_de_bosses.frontal.taches.CreerVues;
 import jeu_de_bosses.frontal.taches.PremierAffichage;
-import jeu_de_bosses.frontal.vues.VueChoixClasse;
+import jeu_de_bosses.frontal.vues.VueMenu;
 
 // 
 public class FrontalProjet implements FrontendFx {
@@ -36,7 +36,7 @@ public class FrontalProjet implements FrontendFx {
                 "/traductions/fr.properties");
         registrar.registerTranslations(Ntro.buildLocale("en"),
                 "/traductions/en.properties");
-        registrar.registerView(VueChoixClasse.class, "/vues/choix_classe.fxml");
+        registrar.registerView(VueMenu.class, "/vues/menu.fxml");
         registrar.registerStylesheet("/styles/dev.css");
 
     }
