@@ -4,7 +4,7 @@ import ca.ntro.app.Ntro;
 import ca.ntro.app.frontend.ViewFx;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
-import jeu_de_bosses.frontal.evenements.PagesChoixClasses;
+import jeu_de_bosses.frontal.evenements.pages2;
 
 public class VueMenu extends ViewFx {
 
@@ -14,9 +14,10 @@ public class VueMenu extends ViewFx {
     @Override
     public void initialize() {
         Ntro.assertNotNull(boutonClass);
-        boutonClass.setOnAction(page2 -> { 
-            Ntro.newEvent(PagesChoixClasses.class).trigger();
+        boutonClass.setOnAction(page2 -> {
+            Ntro.newEvent(pages2.class).trigger();
         });
     }
 
 }
+// methodeA a faire

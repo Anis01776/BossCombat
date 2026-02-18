@@ -16,4 +16,10 @@
 // You should have received a copy of the GNU Affero General Public License
 // along with aquiletour.  If not, see <https://www.gnu.org/licenses/> -->
 
+<?import javafx.scene.layout.* ?>
+<?import javafx.scene.control.* ?>
 
+<StackPane xmlns:fx="http://javafx.com/fxml" 
+    fx:controller="jeu_de_bosses.frontal.vues.VueRacine">
+
+</StackPane>

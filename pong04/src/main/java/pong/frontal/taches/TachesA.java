@@ -23,7 +23,7 @@ public class TachesA {
 
 		     });
 	}
-
+//
 	private static void tacheB(FrontendTasks subTasks) {
 
 		subTasks.task(create(VueRacine.class))

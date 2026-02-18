@@ -1,11 +1,10 @@
 package jeu_de_bosses.frontal.taches;
 
-import static ca.ntro.app.tasks.frontend.FrontendTasks.viewLoader;
-import static ca.ntro.app.tasks.frontend.FrontendTasks.viewLoaders;
-
 import ca.ntro.app.frontend.ViewLoader;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
+import jeu_de_bosses.frontal.vues.VueChoixClasse;
 import jeu_de_bosses.frontal.vues.VueMenu;
+import jeu_de_bosses.frontal.vues.VueRacine;
 
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
 
@@ -14,7 +13,24 @@ public class CreerVues {
         tasks.taskGroup("CreerVues")
                 .waitsFor(viewLoaders())
                 .contains(subTasks -> {
+                    creerRacine(subTasks);
                     creerMenu(subTasks);
+                    creerChoixClasse(subTasks);
+                });
+    }
+
+    private static void creerRacine(FrontendTasks subTasks) {
+
+        subTasks.task(create(VueRacine.class))
+
+                .waitsFor(viewLoader(VueRacine.class))
+
+                .executesAndReturnsValue(inputs -> {
+
+                    ViewLoader<VueRacine> viewLoader = inputs.get(viewLoader(VueRacine.class));
+                    VueRacine vueRacine = viewLoader.createView();
+
+                    return vueRacine;
                 });
     }
 
@@ -23,9 +39,24 @@ public class CreerVues {
                 .waitsFor(viewLoader(VueMenu.class))
                 .executesAndReturnsValue(inputs -> {
                     ViewLoader<VueMenu> viewLoader = inputs.get(viewLoader(VueMenu.class));
-                    VueMenu vueFileAttente = viewLoader.createView();
-                    return vueFileAttente;
+                    VueMenu vueMenu = viewLoader.createView();
+                    return vueMenu;
 
+                });
+    }
+
+    private static void creerChoixClasse(FrontendTasks subTasks) {
+
+        subTasks.task(create(VueChoixClasse.class))
+
+                .waitsFor(viewLoader(VueChoixClasse.class))
+
+                .executesAndReturnsValue(inputs -> {
+
+                    ViewLoader<VueChoixClasse> viewLoader = inputs.get(viewLoader(VueChoixClasse.class));
+                    VueChoixClasse vueChoixClasse = viewLoader.createView();
+
+                    return vueChoixClasse;
                 });
     }
 }

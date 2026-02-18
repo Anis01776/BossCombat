@@ -9,7 +9,7 @@
   alignment="CENTER">
 
   <Label text="%titre" styleClass="titre"/>
-  <Button text="%bouton" styleClass="bouton"/>
+  <Button text="%bouton" fx:id="boutonClass" styleClass="bouton"/>
 
 
 </VBox>

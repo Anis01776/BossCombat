@@ -5,30 +5,30 @@
 <?import javafx.geometry.Insets?>
 
 <BorderPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="jeu_de_bosses.frontal.vues.VueMenu"
-            styleClass="root"
-            prefWidth="1920" prefHeight="1080">
-    
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="jeu_de_bosses.frontal.vues.VueChoixClasse"
+    styleClass="root"
+    prefWidth="1920" prefHeight="1080">
+
     <!-- Titre en haut -->
     <top>
         <VBox alignment="CENTER" styleClass="header-section">
-            <Label fx:id="titleLabel" styleClass="page-title" text="CHANGER DE CLASSE"/>
+            <Label fx:id="titleLabel" styleClass="page-title" text="CHANGER DE CLASSE" />
         </VBox>
     </top>
-    
-    <!-- Contenu central (vide pour l'instant, vous pouvez ajouter vos éléments ici) -->
+
+    <!-- Contenu central -->
     <center>
         <VBox alignment="CENTER" spacing="20" styleClass="content-section">
-            <Label styleClass="placeholder-text" text="Sélectionnez votre classe..."/>
-            <!-- Ajoutez ici vos boutons de classes, images, etc. -->
+            <Label styleClass="placeholder-text" text="Sélectionnez votre classe..." />
+            <Label fx:id="labelClasses" styleClass="classes-text" text="" wrapText="true"/>
         </VBox>
     </center>
-    
+
     <!-- Bouton Retour en bas -->
     <bottom>
         <HBox alignment="CENTER" styleClass="footer-section">
-            <Button fx:id="backButton" styleClass="back-button" text="RETOUR"/>
+            <Button fx:id="boutonA" styleClass="back-button" text="RETOUR" />
         </HBox>
     </bottom>
     

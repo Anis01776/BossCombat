@@ -2,16 +2,30 @@ package jeu_de_bosses.frontal.taches;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import javafx.stage.Window;
+import jeu_de_bosses.frontal.evenements.pages1;
 import jeu_de_bosses.frontal.vues.VueMenu;
+import jeu_de_bosses.frontal.vues.VueRacine;
 
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
+
+import ca.ntro.app.Ntro;
 
 public class PremierAffichage {
 
     public static void creerTaches(FrontendTasks tasks) {
         tasks.taskGroup("PremierAffichage").waitsFor("CreerVues").contains(subTasks -> {
-            installerVueMenu(subTasks);
+            installerVueRacine(subTasks);
             premierAffichage(subTasks);
+            installerVueMenu(subTasks);
+        });
+    }
+
+    private static void installerVueRacine(FrontendTasks subTasks) {
+        subTasks.task("installerVueRacine").waitsFor(window()).waitsFor(created(VueRacine.class)).executes(inputs -> {
+
+            VueRacine vueRacine = inputs.get(created(VueRacine.class));
+            var fenetre = inputs.get(window());
+            fenetre.installRootView(vueRacine);
         });
     }
 
@@ -26,11 +40,8 @@ public class PremierAffichage {
     }
 
     private static void installerVueMenu(FrontendTasks subTasks) {
-        subTasks.task("installerVueMenu").waitsFor(window()).waitsFor(created(VueMenu.class)).executes(inputs -> {
-
-            VueMenu choixClasse = inputs.get(created(VueMenu.class));
-            var fenetre = inputs.get(window());
-            fenetre.installRootView(choixClasse);
+        subTasks.task("installerVueMenu").waitsFor(created(VueMenu.class)).executes(inputs -> {
+            Ntro.newEvent(pages1.class).trigger();
         });
     }
 }
