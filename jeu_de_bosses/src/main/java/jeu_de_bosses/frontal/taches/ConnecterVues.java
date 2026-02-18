@@ -40,7 +40,7 @@ public class ConnecterVues {
 
     private static void afficherChoixClasse(FrontendTasks subTasks) {
 
-        subTasks.task("tacheC2")
+        subTasks.task("afficherChoixClasse")
 
                 .waitsFor(event(pages2.class))
 
