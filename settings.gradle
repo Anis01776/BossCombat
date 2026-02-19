@@ -24,6 +24,7 @@ include 'dep05'
 include 'dep05_extra01'
 include 'dep05_extra02'
 include 'dep05_extra03'
+include 'pong05'
 buildscript {
     repositories {
 	    mavenCentral()
