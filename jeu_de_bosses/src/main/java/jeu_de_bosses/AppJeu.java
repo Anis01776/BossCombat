@@ -13,7 +13,6 @@ import java.util.Locale;
 public class AppJeu implements NtroAppFx {
 
     public static void main(String[] args) {
-        Locale.setDefault(new Locale("fr"));
         NtroAppFx.launch(args);
     }
 

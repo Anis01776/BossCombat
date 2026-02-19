@@ -48,6 +48,7 @@ public class FrontalProjet implements FrontendFx {
                 "/traductions/he.properties");
         registrar.registerTranslations(Ntro.buildLocale("la"),
                 "/traductions/la.properties");
+        registrar.registerDefaultLocale(Ntro.buildLocale("la"));
         registrar.registerView(VueMenu.class, "/vues/menu.fxml");
         registrar.registerView(VueChoixClasse.class, "/vues/choixClasse.fxml");
         registrar.registerView(VueRacine.class, "/vues/racine.fxml");
