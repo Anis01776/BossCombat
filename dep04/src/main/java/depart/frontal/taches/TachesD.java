@@ -19,12 +19,12 @@ public class TachesD {
 
 		     .contains(subTasks -> {
 		    	 
-		    	 tache1(subTasks);
+		    	 tacheD1(subTasks);
 
 		     });
 	}
 
-	private static void tache1(FrontendTasks tasks) {
+	private static void tacheD1(FrontendTasks tasks) {
 		
 		tasks.task("tacheD1")
 		

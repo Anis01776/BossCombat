@@ -1,13 +1,12 @@
 package depart.frontal.taches;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
-import depart.frontal.evenements.EvtA;
 import depart.frontal.vues.VueA;
+import depart.frontal.evenements.EvtA;
 import depart.frontal.vues.VueRacine;
+import ca.ntro.app.Ntro;
 
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
-
-import ca.ntro.app.Ntro;
 
 public class TachesB {
 	
@@ -32,11 +31,11 @@ public class TachesB {
 
 		subTasks.task("tacheB1")
 		
-		      .waitsFor(window())
+		        .waitsFor(window())
 		      
-		      .waitsFor(created(VueRacine.class))
+		        .waitsFor(created(VueRacine.class))
 
-		      .executes(inputs -> {
+		        .executes(inputs -> {
 		    	  
 		    	  var objA  = inputs.get(created(VueRacine.class));
 		    	  var objB  = inputs.get(window());
@@ -45,19 +44,19 @@ public class TachesB {
 		      });
 	}
 
-	private static void tacheB2(FrontendTasks tasks) {
+	private static void tacheB2(FrontendTasks subTasks) {
 
-		tasks.task("tacheB2")
+		subTasks.task("tacheB2")
 
-		     .waitsFor(window())
+		        .waitsFor(window())
 
-		     .executes(inputs -> {
+		        .executes(inputs -> {
 
-		    	 var objA = inputs.get(window());
+		    	    var objC = inputs.get(window());
 
-		    	 objA.show();
-
-		     });
+		    	    objC.show();
+		    	    
+		        });
 	}
 
 	private static void tacheB3(FrontendTasks tasks) {

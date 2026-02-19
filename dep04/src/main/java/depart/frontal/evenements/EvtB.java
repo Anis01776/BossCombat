@@ -6,9 +6,9 @@ import depart.frontal.vues.VueRacine;
 
 public class EvtB extends Event {
 	
-	public EvtB methodeA(VueRacine vueRacine, VueB vueB) {
+	public EvtB methodeA(VueRacine paramA, VueB paramB) {
 
-		 vueRacine.methodeA(vueB);
+		 paramA.methodeA(paramB);
 		 
 		 return this;
 

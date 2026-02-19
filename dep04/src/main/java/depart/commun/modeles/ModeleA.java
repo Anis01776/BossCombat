@@ -17,6 +17,7 @@ public class ModeleA implements Model, WatchJson, WriteObjectGraph {
 	private List<ValeurA> valeurs = new ArrayList<>();
 
 	public void methodeC(VueA vueA) {
+
 		vueA.methodeA(this.toString());
 	}
 	
@@ -39,7 +40,6 @@ public class ModeleA implements Model, WatchJson, WriteObjectGraph {
 			builder.append("  ");
 			builder.append(valeur.toString());
 			builder.append(System.lineSeparator());
-
 		}
 
 		return builder.toString();

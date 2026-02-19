@@ -1,0 +1,79 @@
+{
+  "_C": "ModeleA",
+  "valeurs": {
+    "1FwH": {
+      "_C": "ValeurA",
+      "id": "1FwH",
+      "attrB": 11,
+      "attrA": "str02"
+    },
+    "2SXi": {
+      "_C": "ValeurA",
+      "id": "2SXi",
+      "attrB": 3,
+      "attrA": "str06"
+    },
+    "nA1R": {
+      "_C": "ValeurA",
+      "id": "nA1R",
+      "attrB": 19,
+      "attrA": "str05"
+    },
+    "FttL": {
+      "_C": "ValeurA",
+      "id": "FttL",
+      "attrB": 25,
+      "attrA": "str07"
+    },
+    "T6WE": {
+      "_C": "ValeurA",
+      "id": "T6WE",
+      "attrB": 10,
+      "attrA": "str05"
+    },
+    "xNOy": {
+      "_C": "ValeurA",
+      "id": "xNOy",
+      "attrB": 10,
+      "attrA": "str02"
+    },
+    "P2sc": {
+      "_C": "ValeurA",
+      "id": "P2sc",
+      "attrB": 13,
+      "attrA": "str03"
+    },
+    "uOUg": {
+      "_C": "ValeurA",
+      "id": "uOUg",
+      "attrB": 3,
+      "attrA": "str04"
+    },
+    "MUAA": {
+      "_C": "ValeurA",
+      "id": "MUAA",
+      "attrB": 24,
+      "attrA": "str03"
+    },
+    "ceU5": {
+      "_C": "ValeurA",
+      "id": "ceU5",
+      "attrB": 17,
+      "attrA": "str05"
+    },
+    "sDRJ": {
+      "_C": "ValeurA",
+      "id": "sDRJ",
+      "attrB": 7,
+      "attrA": "str07"
+    },
+    "36DX": {
+      "_C": "ValeurA",
+      "id": "36DX",
+      "attrB": 17,
+      "attrA": "str03"
+    }
+  },
+  "attrB": 10.0,
+  "attrA": false
+}

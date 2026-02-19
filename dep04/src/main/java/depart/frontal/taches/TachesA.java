@@ -17,29 +17,14 @@ public class TachesA {
 		
 		     .contains(subTasks -> {
 		    	 
-				tacheA(subTasks);
-				tacheB(subTasks);
-				tacheC(subTasks);
+				tacheA1(subTasks);
+				tacheA2(subTasks);
+				tacheA3(subTasks);
 
 		     });
 	}
 
-	private static void tacheB(FrontendTasks subTasks) {
-
-		subTasks.task(create(VueRacine.class))
-
-		     .waitsFor(viewLoader(VueRacine.class))
-
-		     .executesAndReturnsValue(inputs -> {
-		    	 
-		    	 var objA = inputs.get(viewLoader(VueRacine.class));
-		    	 var objB = objA.createView();
-
-		    	 return objB;
-		     });
-	}
-
-	private static void tacheA(FrontendTasks subTasks) {
+	private static void tacheA1(FrontendTasks subTasks) {
 
 		subTasks.task(create(VueA.class))
 
@@ -48,13 +33,28 @@ public class TachesA {
 		     .executesAndReturnsValue(inputs -> {
 		    	 
 		    	 var objA = inputs.get(viewLoader(VueA.class));
-		    	 var ojbB = objA.createView();
+		    	 var objB = objA.createView();
 
-		    	 return ojbB;
+		    	 return objB;
 		     });
 	}
 
-	private static void tacheC(FrontendTasks subTasks) {
+	private static void tacheA2(FrontendTasks subTasks) {
+
+		subTasks.task(create(VueRacine.class))
+
+		     .waitsFor(viewLoader(VueRacine.class))
+
+		     .executesAndReturnsValue(inputs -> {
+		    	 
+		    	 var objC = inputs.get(viewLoader(VueRacine.class));
+		    	 var objD = objC.createView();
+
+		    	 return objD;
+		     });
+	}
+
+	private static void tacheA3(FrontendTasks subTasks) {
 
 		subTasks.task(create(VueB.class))
 
@@ -62,12 +62,11 @@ public class TachesA {
 
 		     .executesAndReturnsValue(inputs -> {
 		    	 
-		    	 var objA = inputs.get(viewLoader(VueB.class));
-		    	 var objB = objA.createView();
+		    	 var objE = inputs.get(viewLoader(VueB.class));
+		    	 var objF = objE.createView();
 
-		    	 return objB;
+		    	 return objF;
 		     });
 	}
-
 
 }

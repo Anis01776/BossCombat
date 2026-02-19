@@ -26,29 +26,6 @@ public class TachesC {
 		     });
 	}
 
-
-	private static void tacheC2(FrontendTasks subTasks) {
-
-		subTasks.task("tacheC2")
-		
-		     .waitsFor(event(EvtB.class))
-
-		     .waitsFor(created(VueRacine.class))
-
-		     .waitsFor(created(VueB.class))
-
-		     .executes(inputs -> {
-
-		    	 var objA = inputs.get(event(EvtB.class));
-		    	 var objB = inputs.get(created(VueRacine.class));
-		    	 var objC = inputs.get(created(VueB.class));
-
-		    	 objA.methodeA(objB, objC);
-
-		     });
-		
-	}
-
 	private static void tacheC1(FrontendTasks tasks) {
 
 		tasks.task("tacheC1")
@@ -71,5 +48,26 @@ public class TachesC {
 		      });
 	}
 
+	private static void tacheC2(FrontendTasks subTasks) {
+
+		subTasks.task("tacheC2")
+		
+		     .waitsFor(event(EvtB.class))
+
+		     .waitsFor(created(VueRacine.class))
+
+		     .waitsFor(created(VueB.class))
+
+		     .executes(inputs -> {
+
+		    	 var objD = inputs.get(event(EvtB.class));
+		    	 var objE = inputs.get(created(VueRacine.class));
+		    	 var objF = inputs.get(created(VueB.class));
+
+		    	 objD.methodeA(objE, objF);
+
+		     });
+		
+	}
 
 }

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.* ?>
+<?import javafx.scene.control.* ?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+    fx:controller="depart.frontal.vues.VueA" 
+    styleClass="conteneur,v,center">
+
+    <Pane styleClass="espacement,petit"/>
+
+    <Button 
+        fx:id="boutonA"
+        text="%texteA">
+    </Button>
+
+    <Pane styleClass="espacement,petit"/>
+
+
+	<Label 
+		fx:id="labelA"/>
+
+	<Pane styleClass="espacement,petit"/>
+
+    <Button 
+        fx:id="boutonB"
+        text="%texteB">
+    </Button>
+
+    <Pane styleClass="espacement,petit"/>
+
+
+</VBox>

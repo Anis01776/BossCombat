@@ -1,7 +1,7 @@
 package depart.frontal.vues;
 
-import ca.ntro.app.Ntro;
 import ca.ntro.app.frontend.ViewFx;
+import ca.ntro.app.Ntro;
 import depart.frontal.evenements.EvtB;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
