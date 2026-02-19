@@ -3,13 +3,31 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.control.*?>
 
-<VBox xmlns:fx="http://javafx.com/fxml"
+<VBox xmlns="http://javafx.com/javafx"
+  xmlns:fx="http://javafx.com/fxml"
   fx:controller="jeu_de_bosses.frontal.vues.VueMenu"
-  spacing="20"
-  alignment="CENTER">
+  styleClass="conteneur,v,root">
 
-  <Label text="%titre" styleClass="titre"/>
-  <Button text="%bouton" fx:id="boutonClass" styleClass="bouton"/>
+  <!-- Espace haut -->
+  <Pane styleClass="espacement,moyen" VBox.vgrow="ALWAYS" />
 
+  <!-- Titre -->
+  <HBox styleClass="conteneur,h,center">
+    <Label styleClass="nomJeu" text="%nomJeu" />
+  </HBox>
 
+  <Pane styleClass="espacement,moyen" VBox.vgrow="ALWAYS" />
+
+  <!-- Menu boutons -->
+  <VBox styleClass="conteneur,v,center">
+    <Button fx:id="boutonContinuer" styleClass="bouton-menu" text="%continuer" />
+    <Pane styleClass="espacement,petit" />
+    <Button fx:id="boutonCharger" styleClass="bouton-menu" text="%charger" />
+    <Pane styleClass="espacement,petit" />
+    <Button fx:id="boutonClass" styleClass="bouton-menu" text="%nouvellePartie" />
+    <Pane styleClass="espacement,petit" />
+    <Button fx:id="boutonSysteme" styleClass="bouton-menu" text="%systeme" />
+  </VBox>
+
+  <Pane styleClass="espacement,moyen" VBox.vgrow="ALWAYS" />
 </VBox>
