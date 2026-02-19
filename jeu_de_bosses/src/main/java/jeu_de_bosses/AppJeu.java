@@ -5,8 +5,10 @@ import ca.ntro.app.backend.BackendRegistrar;
 import ca.ntro.app.frontend.FrontendRegistrarFx;
 import ca.ntro.app.messages.MessageRegistrar;
 import ca.ntro.app.models.ModelRegistrar;
+import jeu_de_bosses.commun.messages.MsgAjouterClasse;
 import jeu_de_bosses.commun.modeles.ModeleClasses;
 import jeu_de_bosses.commun.valeurs.ValeurClasses;
+import jeu_de_bosses.dorsal.DorsalProjet;
 import jeu_de_bosses.frontal.FrontalProjet;
 import java.util.Locale;
 
@@ -24,7 +26,7 @@ public class AppJeu implements NtroAppFx {
 
     @Override
     public void registerMessages(MessageRegistrar registrar) {
-
+        registrar.registerMessage(MsgAjouterClasse.class);
     }
 
     @Override
@@ -34,7 +36,7 @@ public class AppJeu implements NtroAppFx {
 
     @Override
     public void registerBackend(BackendRegistrar registrar) {
-   
+        registrar.registerBackend(DorsalProjet.class);
     }
 
 }

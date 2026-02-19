@@ -13,6 +13,7 @@ import jeu_de_bosses.frontal.vues.VueMenu;
 public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
     private String nomJoueur;
     private int idJoueur;
+    private int idClasse = 0;
     private List<ValeurClasses> stats = new ArrayList<>();
 
     public String toString() {
@@ -29,5 +30,9 @@ public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
 
     public void mettreAJourVue(VueChoixClasse vueChoixClasse) {
         vueChoixClasse.afficherClasses(this.toString());
+    }
+
+    public void ajouter(String nomClasse, int hp, int str, int end, int agl, int lvl) {
+        stats.add(new ValeurClasses(String.valueOf(idClasse++), nomClasse, hp, str, end, agl, lvl));
     }
 }

@@ -14,7 +14,10 @@
     <top>
         <VBox alignment="CENTER" styleClass="header-section">
             <Label fx:id="titleLabel" styleClass="page-title" text="CHANGER DE CLASSE" />
-        </VBox>
+        </VBox><Button 
+        fx:id="ajouterClasse"
+        text="ajouter">
+    </Button>
     </top>
 
     <!-- Contenu central -->
