@@ -8,10 +8,12 @@ import ca.ntro.app.models.ModelRegistrar;
 import jeu_de_bosses.commun.modeles.ModeleClasses;
 import jeu_de_bosses.commun.valeurs.ValeurClasses;
 import jeu_de_bosses.frontal.FrontalProjet;
+import java.util.Locale;
 
 public class AppJeu implements NtroAppFx {
 
     public static void main(String[] args) {
+        Locale.setDefault(new Locale("he"));
         NtroAppFx.launch(args);
     }
 

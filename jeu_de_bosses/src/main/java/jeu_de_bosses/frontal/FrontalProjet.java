@@ -40,11 +40,13 @@ public class FrontalProjet implements FrontendFx {
 
     @Override
     public void registerViews(ViewRegistrarFx registrar) {
-        registrar.registerDefaultLocale(Ntro.buildLocale("fr"));
         registrar.registerTranslations(Ntro.buildLocale("fr"),
                 "/traductions/fr.properties");
         registrar.registerTranslations(Ntro.buildLocale("en"),
                 "/traductions/en.properties");
+        registrar.registerTranslations(Ntro.buildLocale("he"),
+                "/traductions/he.properties");
+        registrar.registerDefaultLocale(Ntro.buildLocale("he"));
         registrar.registerView(VueMenu.class, "/vues/menu.fxml");
         registrar.registerView(VueChoixClasse.class, "/vues/choixClasse.fxml");
         registrar.registerView(VueRacine.class, "/vues/racine.fxml");
