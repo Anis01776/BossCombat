@@ -6,8 +6,8 @@ import ca.ntro.app.frontend.FrontendFx;
 import ca.ntro.app.frontend.ViewRegistrarFx;
 import ca.ntro.app.session.SessionRegistrar;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
-import jeu_de_bosses.frontal.evenements.pages1;
-import jeu_de_bosses.frontal.evenements.pages2;
+import jeu_de_bosses.frontal.evenements.EvtAfficherVueMenu;
+import jeu_de_bosses.frontal.evenements.EvtAfficherVueChoixClasse;
 import jeu_de_bosses.frontal.taches.ConnecterVues;
 import jeu_de_bosses.frontal.taches.CreerVues;
 import jeu_de_bosses.frontal.taches.MettreAJourVues;
@@ -29,8 +29,8 @@ public class FrontalProjet implements FrontendFx {
 
     @Override
     public void registerEvents(EventRegistrar registrar) {
-        registrar.registerEvent(pages1.class);
-        registrar.registerEvent(pages2.class);
+        registrar.registerEvent(EvtAfficherVueMenu.class);
+        registrar.registerEvent(EvtAfficherVueChoixClasse.class);
     }
 
     @Override

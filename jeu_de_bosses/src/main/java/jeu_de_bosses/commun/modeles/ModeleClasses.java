@@ -8,13 +8,11 @@ import ca.ntro.app.models.WatchJson;
 import ca.ntro.app.models.WriteObjectGraph;
 import jeu_de_bosses.commun.valeurs.ValeurClasses;
 import jeu_de_bosses.frontal.vues.VueChoixClasse;
-import jeu_de_bosses.frontal.vues.VueMenu;
 
 public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
     private String nomJoueur;
-    private int idJoueur;
-    private int idClasse = 0;
     private List<ValeurClasses> stats = new ArrayList<>();
+    private int prochainId = 0;
 
     public String toString() {
         StringBuilder builder = new StringBuilder();
@@ -33,6 +31,7 @@ public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
     }
 
     public void ajouter(String nomClasse, int hp, int str, int end, int agl, int lvl) {
-        stats.add(new ValeurClasses(String.valueOf(idClasse++), nomClasse, hp, str, end, agl, lvl));
+        stats.add(new ValeurClasses(prochainId, nomClasse, hp, str, end, agl, lvl));
+        prochainId++;
     }
 }

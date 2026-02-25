@@ -10,7 +10,6 @@ import jeu_de_bosses.commun.modeles.ModeleClasses;
 import jeu_de_bosses.commun.valeurs.ValeurClasses;
 import jeu_de_bosses.dorsal.DorsalProjet;
 import jeu_de_bosses.frontal.FrontalProjet;
-import java.util.Locale;
 
 public class AppJeu implements NtroAppFx {
 

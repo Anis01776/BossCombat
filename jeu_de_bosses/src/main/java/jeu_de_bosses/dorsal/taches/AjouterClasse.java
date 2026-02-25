@@ -29,10 +29,10 @@ public class AjouterClasse {
 
                 .executes(inputs -> {
 
-                    var objA = inputs.get(message(MsgAjouterClasse.class));
-                    var objB = inputs.get(model(ModeleClasses.class));
+                    MsgAjouterClasse message = inputs.get(message(MsgAjouterClasse.class));
+                    ModeleClasses modele = inputs.get(model(ModeleClasses.class));
 
-                    objA.Ajouter(objB);
+                    message.Ajouter(modele);
 
                 });
     }

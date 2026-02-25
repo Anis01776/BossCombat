@@ -1,11 +1,10 @@
 package jeu_de_bosses.frontal.taches;
 
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
-import ca.ntro.app.frontend.Frontend;
+import ca.ntro.app.modified.Modified;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import jeu_de_bosses.commun.modeles.ModeleClasses;
 import jeu_de_bosses.frontal.vues.VueChoixClasse;
-import jeu_de_bosses.frontal.vues.VueMenu;
 
 public class MettreAJourVues {
     public static void creerTaches(FrontendTasks tasks) {
@@ -31,10 +30,10 @@ public class MettreAJourVues {
 
                 .executes(inputs -> {
 
-                    var objA = inputs.get(created(VueChoixClasse.class));
-                    var objB = inputs.get(modified(ModeleClasses.class));
+                    VueChoixClasse vue = inputs.get(created(VueChoixClasse.class));
+                    Modified<ModeleClasses> modele = inputs.get(modified(ModeleClasses.class));
 
-                    objB.currentValue().mettreAJourVue(objA);
+                    modele.currentValue().mettreAJourVue(vue);
 
                 });
     }
