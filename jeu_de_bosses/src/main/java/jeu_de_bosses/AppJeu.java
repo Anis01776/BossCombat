@@ -20,7 +20,7 @@ public class AppJeu implements NtroAppFx {
     @Override
     public void registerModels(ModelRegistrar registrar) {
         registrar.registerModel(ModeleClasses.class);
-        registrar.registerValue(ValeurClasses.class);//
+        registrar.registerValue(ValeurClasses.class);
     }
 
     @Override
