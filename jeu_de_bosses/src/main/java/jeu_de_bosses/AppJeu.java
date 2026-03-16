@@ -10,7 +10,6 @@ import jeu_de_bosses.commun.modeles.ModeleClasses;
 import jeu_de_bosses.commun.valeurs.ValeurClasses;
 import jeu_de_bosses.dorsal.DorsalProjet;
 import jeu_de_bosses.frontal.FrontalProjet;
-import java.util.Locale;
 
 public class AppJeu implements NtroAppFx {
 
@@ -21,7 +20,7 @@ public class AppJeu implements NtroAppFx {
     @Override
     public void registerModels(ModelRegistrar registrar) {
         registrar.registerModel(ModeleClasses.class);
-        registrar.registerValue(ValeurClasses.class);//
+        registrar.registerValue(ValeurClasses.class);
     }
 
     @Override

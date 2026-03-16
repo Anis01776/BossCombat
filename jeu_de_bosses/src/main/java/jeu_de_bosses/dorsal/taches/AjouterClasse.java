@@ -8,7 +8,7 @@ import jeu_de_bosses.commun.modeles.ModeleClasses;
 public class AjouterClasse {
     public static void creerTaches(BackendTasks tasks) {
 
-        tasks.taskGroup("TachesG")
+        tasks.taskGroup("AjouterClasse")
 
                 .waitsFor(model(ModeleClasses.class))
 
@@ -29,10 +29,10 @@ public class AjouterClasse {
 
                 .executes(inputs -> {
 
-                    var objA = inputs.get(message(MsgAjouterClasse.class));
-                    var objB = inputs.get(model(ModeleClasses.class));
+                    MsgAjouterClasse message = inputs.get(message(MsgAjouterClasse.class));
+                    ModeleClasses modele = inputs.get(model(ModeleClasses.class));
 
-                    objA.Ajouter(objB);
+                    message.Ajouter(modele);
 
                 });
     }

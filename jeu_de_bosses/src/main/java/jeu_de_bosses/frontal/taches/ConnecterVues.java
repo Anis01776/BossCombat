@@ -3,8 +3,8 @@ package jeu_de_bosses.frontal.taches;
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
-import jeu_de_bosses.frontal.evenements.pages1;
-import jeu_de_bosses.frontal.evenements.pages2;
+import jeu_de_bosses.frontal.evenements.EvtAfficherVueMenu;
+import jeu_de_bosses.frontal.evenements.EvtAfficherVueChoixClasse;
 import jeu_de_bosses.frontal.vues.VueMenu;
 import jeu_de_bosses.frontal.vues.VueRacine;
 import jeu_de_bosses.frontal.vues.VueChoixClasse;
@@ -21,7 +21,7 @@ public class ConnecterVues {
 
         tasks.task("afficherVueMenu")
 
-                .waitsFor(event(pages1.class))
+                .waitsFor(event(EvtAfficherVueMenu.class))
 
                 .waitsFor(created(VueRacine.class))
 
@@ -29,9 +29,9 @@ public class ConnecterVues {
 
                 .executes(inputs -> {
 
-                    var event = inputs.get(event(pages1.class));
-                    var racine = inputs.get(created(VueRacine.class));
-                    var vueMenu = inputs.get(created(VueMenu.class));
+                    EvtAfficherVueMenu event = inputs.get(event(EvtAfficherVueMenu.class));
+                    VueRacine racine = inputs.get(created(VueRacine.class));
+                    VueMenu vueMenu = inputs.get(created(VueMenu.class));
 
                     event.changerVue1(racine, vueMenu);
 
@@ -42,7 +42,7 @@ public class ConnecterVues {
 
         subTasks.task("afficherChoixClasse")
 
-                .waitsFor(event(pages2.class))
+                .waitsFor(event(EvtAfficherVueChoixClasse.class))
 
                 .waitsFor(created(VueRacine.class))
 
@@ -50,9 +50,9 @@ public class ConnecterVues {
 
                 .executes(inputs -> {
 
-                    var event = inputs.get(event(pages2.class));
-                    var racine = inputs.get(created(VueRacine.class));
-                    var vueChoixClasse = inputs.get(created(VueChoixClasse.class));
+                    EvtAfficherVueChoixClasse event = inputs.get(event(EvtAfficherVueChoixClasse.class));
+                    VueRacine racine = inputs.get(created(VueRacine.class));
+                    VueChoixClasse vueChoixClasse = inputs.get(created(VueChoixClasse.class));
 
                     event.changerVue2(racine, vueChoixClasse);
 

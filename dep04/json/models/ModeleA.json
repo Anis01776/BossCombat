@@ -3,20 +3,25 @@
   "valeurs": [
     {
       "_C": "ValeurA",
-      "attrB": 6,
-      "attrA": "str02"
+      "attrB": 28,
+      "attrA": "str06"
     },
     {
       "_C": "ValeurA",
-      "attrB": 13,
+      "attrB": 19,
+      "attrA": "str05"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 10,
       "attrA": "str03"
     },
     {
       "_C": "ValeurA",
-      "attrB": 27,
-      "attrA": "str02"
+      "attrB": 18,
+      "attrA": "str05"
     }
   ],
-  "attrB": 10.0,
-  "attrA": false
+  "attrB": 3.33,
+  "attrA": true
 }

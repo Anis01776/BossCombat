@@ -1,14 +1,14 @@
 package jeu_de_bosses.frontal.taches;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
-import javafx.stage.Window;
-import jeu_de_bosses.frontal.evenements.pages1;
+import jeu_de_bosses.frontal.evenements.EvtAfficherVueMenu;
 import jeu_de_bosses.frontal.vues.VueMenu;
 import jeu_de_bosses.frontal.vues.VueRacine;
 
 import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
 
 import ca.ntro.app.Ntro;
+import ca.ntro.app.services.Window;
 
 public class PremierAffichage {
 
@@ -24,14 +24,14 @@ public class PremierAffichage {
         subTasks.task("installerVueRacine").waitsFor(window()).waitsFor(created(VueRacine.class)).executes(inputs -> {
 
             VueRacine vueRacine = inputs.get(created(VueRacine.class));
-            var fenetre = inputs.get(window());
+            Window fenetre = inputs.get(window());
             fenetre.installRootView(vueRacine);
         });
     }
 
     private static void premierAffichage(FrontendTasks tasks) {
         tasks.task("premierAffichage").waitsFor(window()).executes(inputs -> {
-            var fenetre = inputs.get(window());
+            Window fenetre = inputs.get(window());
             fenetre.setTitle("Jeu de Boss");
             fenetre.fullscreen(true);
             fenetre.show();
@@ -41,7 +41,7 @@ public class PremierAffichage {
 
     private static void installerVueMenu(FrontendTasks subTasks) {
         subTasks.task("installerVueMenu").waitsFor(created(VueMenu.class)).executes(inputs -> {
-            Ntro.newEvent(pages1.class).trigger();
+            Ntro.newEvent(EvtAfficherVueMenu.class).trigger();
         });
     }
 }

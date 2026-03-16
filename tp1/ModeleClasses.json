@@ -1,0 +1,27 @@
+{
+  "_C": "ModeleClasses",
+  "nomJoueur": "Anis",
+  "stats": [
+    {
+      "_C": "ValeurClasses",
+      "str": 80,
+      "lvl": 1,
+      "idClasse": 0,
+      "agl": 40,
+      "hp": 100,
+      "end": 70,
+      "nomClasse": "Guerrier"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 30,
+      "lvl": 1,
+      "idClasse": 1,
+      "agl": 60,
+      "hp": 60,
+      "end": 40,
+      "nomClasse": "Mage"
+    }
+  ],
+  "prochainId": 2
+}
