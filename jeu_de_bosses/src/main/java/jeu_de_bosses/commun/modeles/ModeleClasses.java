@@ -12,7 +12,6 @@ import jeu_de_bosses.frontal.vues.VueMenu;
 
 public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
     private String nomJoueur;
-    private int idJoueur;
     private int idClasse = 0;
     private List<ValeurClasses> stats = new ArrayList<>();
 
