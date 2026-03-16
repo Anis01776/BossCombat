@@ -11,10 +11,6 @@ import jeu_de_bosses.frontal.vues.VueChoixClasse;
 
 public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
     private String nomJoueur;
-<<<<<<< HEAD
-    private int idClasse = 0;
-=======
->>>>>>> d8f5ee56bf5d92b9896554098f2166859c88a3dc
     private List<ValeurClasses> stats = new ArrayList<>();
     private int prochainId = 0;
 
