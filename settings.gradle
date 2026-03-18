@@ -33,6 +33,7 @@ include 'dep06_extra04'
 include 'dep06_extra05'
 include 'dep06_extra06'
 include 'dep06_extra07'
+include 'pong06'
 buildscript {
     repositories {
 	    mavenCentral()

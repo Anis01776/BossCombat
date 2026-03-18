@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.* ?>
+<?import javafx.scene.control.* ?>
+
+<HBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="depart.frontal.fragments.FragmentA" 
+      styleClass="conteneur,h,center,partie-en-file">  
+
+    <Pane styleClass="espacement,petit"/>
+
+<VBox styleClass="center" HBox.hgrow="ALWAYS">
+
+    <Pane styleClass="espacement,petit"/>
+
+    <HBox styleClass="center" HBox.hgrow="ALWAYS">
+
+        <Pane styleClass="espacement,petit"/>
+
+            <Label 
+		fx:id="labelA"/>
+
+	<Pane styleClass="espacement,petit"/>
+
+	
+<Label 
+fx:id="labelB"/>
+
+<Pane styleClass="espacement,petit"/>      <!-- ajouter le HBox.hgrow -->
+
+<Button 
+    fx:id="boutonA"
+    text="%jouer"/>                        <!-- ajouter -->
+
+    <Pane styleClass="espacement,petit"/>
+
+        <Pane styleClass="espacement,petit"/>
+
+    </HBox>
+
+</VBox>
+
+</HBox>
