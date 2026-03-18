@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.* ?>
+<?import javafx.scene.control.* ?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+    fx:controller="depart.frontal.fragments.FragmentA" 
+    styleClass="conteneur,v,center,valeur"
+    HBox.hgrow="ALWAYS">
+
+    <Pane styleClass="espacement,petit"/>
+
+
+	<Label 
+		fx:id="labelA"/>
+
+	<Pane styleClass="espacement,petit"/>
+
+	<Label 
+		fx:id="labelB"/>
+
+    <Pane styleClass="espacement,petit"/>
+
+</VBox>

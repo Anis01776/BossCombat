@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.* ?>
+<?import javafx.scene.control.* ?>
+<?import depart.frontal.controles.LabelDepart ?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+    fx:controller="depart.frontal.vues.VueA" 
+    styleClass="conteneur,v,center">
+
+    <Pane styleClass="espacement,moyen" VBox.vgrow="ALWAYS"/>
+
+    <Button 
+        fx:id="boutonA"
+        text="%texteA">
+    </Button>
+
+    <Pane styleClass="espacement,moyen" VBox.vgrow="ALWAYS"/>
+
+
+	<LabelDepart 
+		fx:id="labelA"/>
+
+    <Pane styleClass="espacement,petit"/>
+
+	<LabelDepart
+		fx:id="labelB"/>
+
+    <Pane styleClass="espacement,petit"/>
+
+	<HBox
+	    styleClass="conteneur,h,center-left"
+		fx:id="conteneurA"/>
+
+	<Pane styleClass="espacement,moyen" VBox.vgrow="ALWAYS"/>
+
+    <Button 
+        fx:id="boutonB"
+        text="%texteB">
+    </Button>
+
+    <Pane styleClass="espacement,moyen" VBox.vgrow="ALWAYS"/>
+
+
+</VBox>
