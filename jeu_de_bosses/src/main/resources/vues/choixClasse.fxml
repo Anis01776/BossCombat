@@ -12,27 +12,34 @@
 
     <!-- Titre en haut -->
     <top>
-        <VBox alignment="CENTER" styleClass="header-section">
-            <Label fx:id="titleLabel" styleClass="page-title" text="CHANGER DE CLASSE" />
-        </VBox><Button 
-        fx:id="ajouterClasse"
-        text="ajouter">
-    </Button>
+        <HBox alignment="CENTER_LEFT" styleClass="header-section">
+            <Label fx:id="titleLabel" styleClass="page-title" text="CHANGER DE CLASSE"
+                   HBox.hgrow="ALWAYS"/>
+            <Button fx:id="ajouterClasse" styleClass="add-button" text="+ Ajouter"/>
+        </HBox>
     </top>
 
-    <!-- Contenu central -->
+    <!-- Contenu central avec scroll -->
     <center>
-        <VBox alignment="CENTER" spacing="20" styleClass="content-section">
-            <Label styleClass="placeholder-text" text="Sélectionnez votre classe..." />
-            <Label fx:id="labelClasses" styleClass="classes-text" text="" wrapText="true"/>
-        </VBox>
+        <ScrollPane fitToWidth="true" styleClass="scroll-classes">
+            <VBox alignment="TOP_CENTER" spacing="10" styleClass="content-section">
+                <HBox>
+                    <Pane styleClass="espacement,moyen"/>
+                    <VBox fx:id="conteneurA"
+                          styleClass="conteneur,v,top-center"
+                          spacing="10"
+                          HBox.hgrow="ALWAYS"/>
+                    <Pane styleClass="espacement,moyen"/>
+                </HBox>
+            </VBox>
+        </ScrollPane>
     </center>
 
     <!-- Bouton Retour en bas -->
     <bottom>
         <HBox alignment="CENTER" styleClass="footer-section">
-            <Button fx:id="boutonA" styleClass="back-button" text="RETOUR" />
+            <Button fx:id="boutonA" styleClass="back-button" text="RETOUR"/>
         </HBox>
     </bottom>
-    
+
 </BorderPane>

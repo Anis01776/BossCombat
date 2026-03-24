@@ -27,7 +27,11 @@ public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
     }
 
     public void mettreAJourVue(VueChoixClasse vueChoixClasse) {
-        vueChoixClasse.afficherClasses(this.toString());
+        vueChoixClasse.viderFragment();
+        for(ValeurClasses valeur : stats){
+            vueChoixClasse.ajouterFragment(valeur);
+        }
+
     }
 
     public void ajouter(String nomClasse, int hp, int str, int end, int agl, int lvl) {

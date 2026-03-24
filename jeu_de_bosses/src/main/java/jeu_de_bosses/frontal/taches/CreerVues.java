@@ -2,6 +2,7 @@ package jeu_de_bosses.frontal.taches;
 
 import ca.ntro.app.frontend.ViewLoader;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
+import jeu_de_bosses.frontal.fragments.FragmentClass;
 import jeu_de_bosses.frontal.vues.VueChoixClasse;
 import jeu_de_bosses.frontal.vues.VueMenu;
 import jeu_de_bosses.frontal.vues.VueRacine;
@@ -51,11 +52,14 @@ public class CreerVues {
 
                 .waitsFor(viewLoader(VueChoixClasse.class))
 
+                .waitsFor(viewLoader(FragmentClass.class))
+
                 .executesAndReturnsValue(inputs -> {
 
+                    ViewLoader<FragmentClass> viewLoaderFragments = inputs.get(viewLoader(FragmentClass.class));
                     ViewLoader<VueChoixClasse> viewLoader = inputs.get(viewLoader(VueChoixClasse.class));
                     VueChoixClasse vueChoixClasse = viewLoader.createView();
-
+                    vueChoixClasse.setViewLoader(viewLoaderFragments);
                     return vueChoixClasse;
                 });
     }
