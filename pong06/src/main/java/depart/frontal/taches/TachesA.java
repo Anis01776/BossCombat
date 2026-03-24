@@ -24,7 +24,7 @@ public class TachesA {
 
 		     });
 	}
-
+//
 	private static void tacheA1(FrontendTasks subTasks) {
 
 		subTasks.task(create(VueA.class))

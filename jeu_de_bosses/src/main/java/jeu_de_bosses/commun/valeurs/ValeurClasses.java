@@ -1,6 +1,7 @@
 package jeu_de_bosses.commun.valeurs;
 
 import ca.ntro.app.models.ModelValue;
+import jeu_de_bosses.frontal.fragments.FragmentClass;
 
 public class ValeurClasses implements ModelValue {
     private String nomClasse;
@@ -26,9 +27,10 @@ public class ValeurClasses implements ModelValue {
         return idClasse;
     }
 
-    @Override
-    public String toString() {
-        return nomClasse + "\n Hp : " + hp + "\n Force : " + str + "\n Endurence : "
-                + end + "\n Agilite : " + agl + "\n niveau : " + lvl;
-    }
+    
+    public void afficherDans(FragmentClass fragment) {
+    fragment.afficherNom(nomClasse);
+    fragment.afficherNiveau(lvl);
+    fragment.afficherStats(hp, str, end, agl);
+}
 }

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<HBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="jeu_de_bosses.frontal.fragments.FragmentClass"
+      styleClass="partie-en-file">
+
+    <Pane styleClass="espacement,petit"/>
+
+    <VBox HBox.hgrow="ALWAYS">
+
+        <Pane styleClass="espacement,petit"/>
+
+        <!-- Nom + Niveau -->
+        <HBox>
+            <Pane styleClass="espacement,petit"/>
+            <Label fx:id="labelNom" styleClass="nom-classe"/>
+            <Pane styleClass="espacement,petit" HBox.hgrow="ALWAYS"/>
+            <Label fx:id="labelNiveau" styleClass="niveau-classe"/>
+            <Pane styleClass="espacement,petit"/>
+        </HBox>
+
+        <Pane styleClass="espacement,petit"/>
+
+        <!-- SÃŠparateur -->
+        <Separator/>
+
+        <Pane styleClass="espacement,petit"/>
+
+        <!-- Stats -->
+        <HBox>
+            <Pane styleClass="espacement,petit"/>
+
+            <VBox alignment="CENTER">
+                <Label text="HP" styleClass="stat-label"/>
+                <Label fx:id="labelHp" styleClass="stat-valeur"/>
+            </VBox>
+
+            <Pane styleClass="espacement,petit" HBox.hgrow="ALWAYS"/>
+
+            <VBox alignment="CENTER">
+                <Label text="FOR" styleClass="stat-label"/>
+                <Label fx:id="labelStr" styleClass="stat-valeur"/>
+            </VBox>
+
+            <Pane styleClass="espacement,petit" HBox.hgrow="ALWAYS"/>
+
+            <VBox alignment="CENTER">
+                <Label text="END" styleClass="stat-label"/>
+                <Label fx:id="labelEnd" styleClass="stat-valeur"/>
+            </VBox>
+
+            <Pane styleClass="espacement,petit" HBox.hgrow="ALWAYS"/>
+
+            <VBox alignment="CENTER">
+                <Label text="AGL" styleClass="stat-label"/>
+                <Label fx:id="labelAgl" styleClass="stat-valeur"/>
+            </VBox>
+
+            <Pane styleClass="espacement,petit"/>
+        </HBox>
+
+        <Pane styleClass="espacement,petit"/>
+
+    </VBox>
+
+    <Pane styleClass="espacement,petit"/>
+
+</HBox>
