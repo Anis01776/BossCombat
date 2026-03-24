@@ -1,0 +1,17 @@
+package depart.commun.enums;
+
+public enum ActionJoueur {
+	
+	BOUGER_NORD,
+	BOUGER_NORD_EST,
+	BOUGER_EST,
+	BOUGER_SUD_EST,
+	BOUGER_SUD,
+	BOUGER_SUD_OUEST,
+	BOUGER_OUEST,
+	BOUGER_NORD_OUEST,
+
+	FRAPPER, 
+	ARRETER;
+
+}
