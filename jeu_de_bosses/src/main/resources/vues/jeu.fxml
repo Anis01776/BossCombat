@@ -1,0 +1,12 @@
+<?import jeu_de_bosses.frontal.controles.CanvasJeu?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<StackPane xmlns="http://javafx.com/javafx"
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="jeu_de_bosses.frontal.vues.VueJeu"
+    styleClass="conteneur,v,root">
+    <CanvasJeu
+        fx:id="canvas"
+        styleClass="canvas"
+        HBox.hgrow="ALWAYS" />
+</StackPane>

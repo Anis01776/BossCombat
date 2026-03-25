@@ -1,0 +1,25 @@
+package jeu_de_bosses.commun.monde2d;
+
+import ca.ntro.app.fx.controls.World2dMouseEventFx;
+import ca.ntro.app.world2d.World2dFx;
+import jeu_de_bosses.commun.enums.ActionJoueur;
+
+public class Monde2d extends World2dFx {
+
+    Joueur joueur = new Joueur();
+
+    public Monde2d() {
+        super();
+        addObject2d("joueur", 2, joueur);
+        addObject2d("terrain", 1, new Terrain2d());
+    }
+
+    @Override
+    protected void onMouseEventNotConsumed(World2dMouseEventFx mouseEvent) {
+    }
+
+    public void bougerJoueur(ActionJoueur actionJoueur) {
+        joueur.bouger(actionJoueur);
+    }
+
+}

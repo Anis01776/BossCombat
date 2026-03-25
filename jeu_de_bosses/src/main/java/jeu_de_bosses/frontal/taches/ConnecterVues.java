@@ -4,16 +4,19 @@ import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import jeu_de_bosses.frontal.evenements.EvtAfficherVueMenu;
+import jeu_de_bosses.frontal.evenements.EvtAfficherJeu;
 import jeu_de_bosses.frontal.evenements.EvtAfficherVueChoixClasse;
 import jeu_de_bosses.frontal.vues.VueMenu;
 import jeu_de_bosses.frontal.vues.VueRacine;
 import jeu_de_bosses.frontal.vues.VueChoixClasse;
+import jeu_de_bosses.frontal.vues.VueJeu;
 
 public class ConnecterVues {
     public static void creerTaches(FrontendTasks tasks) {
         tasks.taskGroup("ConnecterVues").waitsFor("PremierAffichage").contains(subTasks -> {
             afficherVueMenu(subTasks);
             afficherChoixClasse(subTasks);
+            afficherJeu(subTasks);
         });
     }
 
@@ -58,5 +61,18 @@ public class ConnecterVues {
 
                 });
 
+    }
+
+    private static void afficherJeu(FrontendTasks subTasks) {
+        subTasks.task("afficherJeu")
+                .waitsFor(event(EvtAfficherJeu.class))
+                .waitsFor(created(VueRacine.class))
+                .waitsFor(created(VueJeu.class))
+                .executes(inputs -> {
+                    EvtAfficherJeu event = inputs.get(event(EvtAfficherJeu.class));
+                    VueRacine racine = inputs.get(created(VueRacine.class));
+                    VueJeu vueJeu = inputs.get(created(VueJeu.class));
+                    event.changerVue3(racine, vueJeu);
+                });
     }
 }

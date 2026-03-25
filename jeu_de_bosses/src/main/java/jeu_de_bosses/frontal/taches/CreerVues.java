@@ -4,6 +4,7 @@ import ca.ntro.app.frontend.ViewLoader;
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import jeu_de_bosses.frontal.fragments.FragmentClass;
 import jeu_de_bosses.frontal.vues.VueChoixClasse;
+import jeu_de_bosses.frontal.vues.VueJeu;
 import jeu_de_bosses.frontal.vues.VueMenu;
 import jeu_de_bosses.frontal.vues.VueRacine;
 
@@ -17,6 +18,7 @@ public class CreerVues {
                     creerRacine(subTasks);
                     creerMenu(subTasks);
                     creerChoixClasse(subTasks);
+                    creerJeu(subTasks);
                 });
     }
 
@@ -61,6 +63,16 @@ public class CreerVues {
                     VueChoixClasse vueChoixClasse = viewLoader.createView();
                     vueChoixClasse.setViewLoader(viewLoaderFragments);
                     return vueChoixClasse;
+                });
+    }
+
+    private static void creerJeu(FrontendTasks subTasks) {
+        subTasks.task(create(VueJeu.class))
+                .waitsFor(viewLoader(VueJeu.class))
+                .executesAndReturnsValue(inputs -> {
+                    ViewLoader<VueJeu> viewLoader = inputs.get(viewLoader(VueJeu.class));
+                    VueJeu vueJeu = viewLoader.createView();
+                    return vueJeu;
                 });
     }
 }

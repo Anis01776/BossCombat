@@ -2,6 +2,8 @@ package jeu_de_bosses.frontal.taches;
 
 import ca.ntro.app.tasks.frontend.FrontendTasks;
 import jeu_de_bosses.frontal.evenements.EvtAfficherVueMenu;
+import jeu_de_bosses.frontal.vues.VueChoixClasse;
+import jeu_de_bosses.frontal.vues.VueJeu;
 import jeu_de_bosses.frontal.vues.VueMenu;
 import jeu_de_bosses.frontal.vues.VueRacine;
 
@@ -21,27 +23,36 @@ public class PremierAffichage {
     }
 
     private static void installerVueRacine(FrontendTasks subTasks) {
-        subTasks.task("installerVueRacine").waitsFor(window()).waitsFor(created(VueRacine.class)).executes(inputs -> {
-
-            VueRacine vueRacine = inputs.get(created(VueRacine.class));
-            Window fenetre = inputs.get(window());
-            fenetre.installRootView(vueRacine);
-        });
+        subTasks.task("installerVueRacine")
+                .waitsFor(window())
+                .waitsFor(created(VueRacine.class))
+                .executes(inputs -> {
+                    VueRacine vueRacine = inputs.get(created(VueRacine.class));
+                    Window fenetre = inputs.get(window());
+                    fenetre.installRootView(vueRacine);
+                });
     }
 
     private static void premierAffichage(FrontendTasks tasks) {
-        tasks.task("premierAffichage").waitsFor(window()).executes(inputs -> {
-            Window fenetre = inputs.get(window());
-            fenetre.setTitle("Jeu de Boss");
-            fenetre.fullscreen(true);
-            fenetre.show();
-        });
+        tasks.task("premierAffichage")
+                .waitsFor(window())
+                .executes(inputs -> {
+                    Window fenetre = inputs.get(window());
+                    fenetre.setTitle("Jeu de Boss");
+                    fenetre.fullscreen(true);
+                    fenetre.show();
+                });
 
     }
 
     private static void installerVueMenu(FrontendTasks subTasks) {
-        subTasks.task("installerVueMenu").waitsFor(created(VueMenu.class)).executes(inputs -> {
-            Ntro.newEvent(EvtAfficherVueMenu.class).trigger();
-        });
+        subTasks.task("installerVueMenu")
+                .waitsFor(created(VueRacine.class))
+                .waitsFor(created(VueMenu.class))
+                .waitsFor(created(VueChoixClasse.class))
+                .waitsFor(created(VueJeu.class))
+                .executes(inputs -> {
+                    Ntro.newEvent(EvtAfficherVueMenu.class).trigger();
+                });
     }
 }
