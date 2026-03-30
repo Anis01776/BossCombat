@@ -44,6 +44,10 @@ include 'dep07_extra06'
 include 'dep07_extra07'
 include 'dep07_extra08'
 include 'pong07'
+include 'dep08'
+include 'dep08_extra01'
+include 'dep08_extra02'
+include 'dep08_extra03'
 buildscript {
     repositories {
 	    mavenCentral()
