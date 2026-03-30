@@ -1,0 +1,10 @@
+plugins {
+    id 'ntro-project'
+}
+
+ntroProject.appClass    = "pong.AppPong"
+ntroProject.clientClass = "pong.ClientPong"
+ntroProject.serverClass = "pong.ServeurPong"
+
+ntroProject.languages = ["fr","en"]
+

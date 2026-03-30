@@ -1,0 +1,78 @@
+package pong.frontal.taches;
+
+import ca.ntro.app.tasks.frontend.FrontendTasks;
+import pong.frontal.fragments.FragmentA;
+import pong.frontal.vues.VueA;
+import pong.frontal.vues.VueB;
+import pong.frontal.vues.VueRacine;
+
+import static ca.ntro.app.tasks.frontend.FrontendTasks.*;
+
+public class TachesA {
+	
+	public static void creerTaches(FrontendTasks tasks) {
+		
+		tasks.taskGroup("TachesA")
+		
+		     .waitsFor(viewLoaders())
+		
+		     .contains(subTasks -> {
+		    	 
+				tacheA1(subTasks);
+				tacheA2(subTasks);
+				tacheA3(subTasks);
+
+		     });
+	}
+
+	private static void tacheA1(FrontendTasks subTasks) {
+
+		subTasks.task(create(VueA.class))
+
+		     .waitsFor(viewLoader(VueA.class))
+
+		     .waitsFor(viewLoader(FragmentA.class))
+
+		     .executesAndReturnsValue(inputs -> {
+		    	 
+		    	 var objA = inputs.get(viewLoader(VueA.class));
+		    	 var objA2 = inputs.get(viewLoader(FragmentA.class));
+		    	 var objB = objA.createView();
+		    	 
+		    	 objB.methodeB(objA2);
+
+		    	 return objB;
+		     });
+	}
+
+	private static void tacheA2(FrontendTasks subTasks) {
+
+		subTasks.task(create(VueRacine.class))
+
+		     .waitsFor(viewLoader(VueRacine.class))
+
+		     .executesAndReturnsValue(inputs -> {
+		    	 
+		    	 var objC = inputs.get(viewLoader(VueRacine.class));
+		    	 var objD = objC.createView();
+
+		    	 return objD;
+		     });
+	}
+
+	private static void tacheA3(FrontendTasks subTasks) {
+
+		subTasks.task(create(VueB.class))
+
+		     .waitsFor(viewLoader(VueB.class))
+
+		     .executesAndReturnsValue(inputs -> {
+		    	 
+		    	 var objE = inputs.get(viewLoader(VueB.class));
+		    	 var objF = objE.createView();
+
+		    	 return objF;
+		     });
+	}
+
+}
