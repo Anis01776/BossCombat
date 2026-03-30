@@ -4,12 +4,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 import ca.ntro.app.models.Model;
-import ca.ntro.app.models.WatchJson;
 import ca.ntro.app.models.WriteObjectGraph;
 import jeu_de_bosses.commun.valeurs.ValeurClasses;
 import jeu_de_bosses.frontal.vues.VueChoixClasse;
 
-public class ModeleClasses implements Model, WatchJson, WriteObjectGraph {
+public class ModeleClasses implements Model, WriteObjectGraph {
     private String nomJoueur;
     private List<ValeurClasses> stats = new ArrayList<>();
     private int prochainId = 0;

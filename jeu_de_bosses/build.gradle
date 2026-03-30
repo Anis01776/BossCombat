@@ -3,4 +3,6 @@ plugins {
 }
 
 ntroProject.appClass = "jeu_de_bosses.AppJeu" 
+ntroProject.clientClass = "jeu_de_bosses.ClientJeu" 
+ntroProject.serverClass = "jeu_de_bosses.ServeurJeu" 
 ntroProject.languages = ["fr","en","he","la"]
