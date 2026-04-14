@@ -1,17 +1,6 @@
 {
   "_C": "ModeleClasses",
   "nomJoueur": null,
-  "stats": [
-    {
-      "_C": "ValeurClasses",
-      "str": 29,
-      "lvl": 4,
-      "idClasse": 0,
-      "agl": 24,
-      "hp": 4,
-      "end": 55,
-      "nomClasse": "Druide"
-    }
-  ],
-  "prochainId": 1
+  "stats": [],
+  "prochainId": 0
 }
