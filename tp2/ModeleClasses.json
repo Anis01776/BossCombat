@@ -1,0 +1,47 @@
+{
+  "_C": "ModeleClasses",
+  "nomJoueur": null,
+  "stats": [
+    {
+      "_C": "ValeurClasses",
+      "str": 21,
+      "lvl": 77,
+      "idClasse": 0,
+      "agl": 34,
+      "hp": 70,
+      "end": 35,
+      "nomClasse": "Druide"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 50,
+      "lvl": 24,
+      "idClasse": 1,
+      "agl": 22,
+      "hp": 92,
+      "end": 49,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 35,
+      "lvl": 36,
+      "idClasse": 2,
+      "agl": 31,
+      "hp": 49,
+      "end": 76,
+      "nomClasse": "Druide"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 19,
+      "lvl": 35,
+      "idClasse": 3,
+      "agl": 36,
+      "hp": 19,
+      "end": 78,
+      "nomClasse": "Guerrier"
+    }
+  ],
+  "prochainId": 4
+}

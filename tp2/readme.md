@@ -1,0 +1,3 @@
+sh gradlew jeu_de_bossesServeur
+sh gradlew jeu_de_bossesClient
+sh gradlew jeu_de_bossesClient
