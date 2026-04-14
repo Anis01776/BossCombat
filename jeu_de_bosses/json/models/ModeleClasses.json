@@ -21,7 +21,267 @@
       "hp": 60,
       "end": 40,
       "nomClasse": "Mage"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 39,
+      "lvl": 17,
+      "idClasse": 27,
+      "agl": 39,
+      "hp": 19,
+      "end": 39,
+      "nomClasse": "Archer"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 74,
+      "lvl": 33,
+      "idClasse": 28,
+      "agl": 46,
+      "hp": 90,
+      "end": 63,
+      "nomClasse": "Guerrier"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 32,
+      "lvl": 86,
+      "idClasse": 29,
+      "agl": 41,
+      "hp": 10,
+      "end": 17,
+      "nomClasse": "Mage"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 35,
+      "lvl": 93,
+      "idClasse": 30,
+      "agl": 98,
+      "hp": 16,
+      "end": 33,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 47,
+      "lvl": 61,
+      "idClasse": 31,
+      "agl": 92,
+      "hp": 81,
+      "end": 85,
+      "nomClasse": "Archer"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 31,
+      "lvl": 5,
+      "idClasse": 32,
+      "agl": 63,
+      "hp": 3,
+      "end": 35,
+      "nomClasse": "Paladin"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 88,
+      "lvl": 6,
+      "idClasse": 33,
+      "agl": 20,
+      "hp": 90,
+      "end": 63,
+      "nomClasse": "Mage"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 36,
+      "lvl": 32,
+      "idClasse": 34,
+      "agl": 13,
+      "hp": 42,
+      "end": 92,
+      "nomClasse": "Mage"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 7,
+      "lvl": 67,
+      "idClasse": 35,
+      "agl": 75,
+      "hp": 45,
+      "end": 47,
+      "nomClasse": "Guerrier"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 37,
+      "lvl": 75,
+      "idClasse": 36,
+      "agl": 46,
+      "hp": 31,
+      "end": 55,
+      "nomClasse": "Druide"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 83,
+      "lvl": 34,
+      "idClasse": 37,
+      "agl": 52,
+      "hp": 87,
+      "end": 4,
+      "nomClasse": "Archer"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 89,
+      "lvl": 63,
+      "idClasse": 38,
+      "agl": 56,
+      "hp": 7,
+      "end": 96,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 42,
+      "lvl": 77,
+      "idClasse": 39,
+      "agl": 33,
+      "hp": 46,
+      "end": 93,
+      "nomClasse": "Archer"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 4,
+      "lvl": 58,
+      "idClasse": 40,
+      "agl": 80,
+      "hp": 85,
+      "end": 19,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 30,
+      "lvl": 91,
+      "idClasse": 41,
+      "agl": 16,
+      "hp": 35,
+      "end": 28,
+      "nomClasse": "Mage"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 93,
+      "lvl": 40,
+      "idClasse": 42,
+      "agl": 30,
+      "hp": 55,
+      "end": 66,
+      "nomClasse": "Mage"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 69,
+      "lvl": 30,
+      "idClasse": 43,
+      "agl": 34,
+      "hp": 86,
+      "end": 53,
+      "nomClasse": "Paladin"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 98,
+      "lvl": 8,
+      "idClasse": 44,
+      "agl": 90,
+      "hp": 87,
+      "end": 64,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 56,
+      "lvl": 56,
+      "idClasse": 45,
+      "agl": 71,
+      "hp": 31,
+      "end": 41,
+      "nomClasse": "Paladin"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 67,
+      "lvl": 98,
+      "idClasse": 46,
+      "agl": 97,
+      "hp": 59,
+      "end": 1,
+      "nomClasse": "Guerrier"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 1,
+      "lvl": 50,
+      "idClasse": 47,
+      "agl": 59,
+      "hp": 36,
+      "end": 32,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 18,
+      "lvl": 71,
+      "idClasse": 48,
+      "agl": 70,
+      "hp": 64,
+      "end": 35,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 39,
+      "lvl": 25,
+      "idClasse": 49,
+      "agl": 80,
+      "hp": 69,
+      "end": 26,
+      "nomClasse": "Voleur"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 89,
+      "lvl": 85,
+      "idClasse": 50,
+      "agl": 27,
+      "hp": 52,
+      "end": 66,
+      "nomClasse": "Guerrier"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 44,
+      "lvl": 21,
+      "idClasse": 51,
+      "agl": 90,
+      "hp": 97,
+      "end": 34,
+      "nomClasse": "Archer"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 11,
+      "lvl": 33,
+      "idClasse": 52,
+      "agl": 86,
+      "hp": 87,
+      "end": 3,
+      "nomClasse": "Archer"
     }
   ],
-  "prochainId": 27
+  "prochainId": 53
 }

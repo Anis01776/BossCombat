@@ -1,7 +1,6 @@
 {
   "_C": "ModeleA",
-  "valeurs": [
-  ],
-  "attrB": 3.33,
-  "attrA": true
+  "valeurs": [],
+  "attrB": 10.0,
+  "attrA": false
 }

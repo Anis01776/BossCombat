@@ -1,0 +1,37 @@
+{
+  "_C": "ModeleClasses",
+  "nomJoueur": null,
+  "stats": [
+    {
+      "_C": "ValeurClasses",
+      "str": 34,
+      "lvl": 79,
+      "idClasse": 0,
+      "agl": 89,
+      "hp": 45,
+      "end": 87,
+      "nomClasse": "Druide"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 65,
+      "lvl": 33,
+      "idClasse": 1,
+      "agl": 17,
+      "hp": 97,
+      "end": 24,
+      "nomClasse": "Guerrier"
+    },
+    {
+      "_C": "ValeurClasses",
+      "str": 86,
+      "lvl": 72,
+      "idClasse": 2,
+      "agl": 11,
+      "hp": 85,
+      "end": 62,
+      "nomClasse": "Archer"
+    }
+  ],
+  "prochainId": 3
+}

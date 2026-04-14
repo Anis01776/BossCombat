@@ -1,16 +1,20 @@
 package jeu_de_bosses.frontal.vues;
 
+import ca.ntro.app.backend.BackendRegistrar;
 import ca.ntro.app.Ntro;
 import ca.ntro.app.frontend.ViewFx;
 import ca.ntro.app.frontend.ViewLoader;
+import ca.ntro.ntro_core_impl.identifyers.ModelId;
 import javafx.scene.control.Label;
 import javafx.scene.layout.Pane;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import jeu_de_bosses.commun.messages.MsgAjouterClasse;
+import jeu_de_bosses.commun.modeles.ModeleClasses;
 import jeu_de_bosses.commun.valeurs.ValeurClasses;
 import jeu_de_bosses.frontal.evenements.EvtAfficherVueMenu;
 import jeu_de_bosses.frontal.fragments.FragmentClass;
+import jeu_de_bosses.frontal.taches.PremierAffichage;
 import jeu_de_bosses.maquettes.MaquetteClasse;
 
 public class VueChoixClasse extends ViewFx {
@@ -38,6 +42,7 @@ public class VueChoixClasse extends ViewFx {
         });
         ajouterClasse.setOnAction(evtFx -> {
             Ntro.newMessage(MsgAjouterClasse.class).setNomClasse(MaquetteClasse.nomClasse())
+                    .setModelSelection(ModeleClasses.class,ModeleClasses.class.getSimpleName())
                     .setHp(MaquetteClasse.statAuHasard())
                     .setStr(MaquetteClasse.statAuHasard())
                     .setAgl(MaquetteClasse.statAuHasard())

@@ -1,0 +1,37 @@
+{
+  "_C": "ModeleA",
+  "valeurs": [
+    {
+      "_C": "ValeurA",
+      "attrB": 11,
+      "attrA": "str07"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 7,
+      "attrA": "str05"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 21,
+      "attrA": "str06"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 3,
+      "attrA": "str07"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 5,
+      "attrA": "str05"
+    },
+    {
+      "_C": "ValeurA",
+      "attrB": 10,
+      "attrA": "str05"
+    }
+  ],
+  "attrB": 10.0,
+  "attrA": false
+}

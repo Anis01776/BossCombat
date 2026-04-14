@@ -2,7 +2,11 @@ plugins {
     id 'ntro-project'
 }
 
-ntroProject.appClass = "jeu_de_bosses.AppJeu" 
+ntroProject.appClass = "jeu_de_bosses.AppJeu"
+
 ntroProject.clientClass = "jeu_de_bosses.ClientJeu" 
 ntroProject.serverClass = "jeu_de_bosses.ServeurJeu" 
+
+ntroProject.users  = ["Admin","Anis"]
+
 ntroProject.languages = ["fr","en","he","la"]

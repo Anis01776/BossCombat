@@ -1,0 +1,58 @@
+{
+  "_C": "ModeleFileAttente",
+  "parties": [
+    {
+      "_C": "PartieEnFile",
+      "idPartie": "0",
+      "scoreJoueurB": 1,
+      "nomJoueurA": "Mehdi",
+      "scoreJoueurA": 0,
+      "nomJoueurB": "Élisabeth",
+      "idJoueurA": "mehdi",
+      "idJoueurB": "élisabeth"
+    },
+    {
+      "_C": "PartieEnFile",
+      "idPartie": "1",
+      "scoreJoueurB": 5,
+      "nomJoueurA": "Firas",
+      "scoreJoueurA": 1,
+      "nomJoueurB": "Ichiro",
+      "idJoueurA": "firas",
+      "idJoueurB": "ichiro"
+    },
+    {
+      "_C": "PartieEnFile",
+      "idPartie": "2",
+      "scoreJoueurB": 2,
+      "nomJoueurA": "Ashwin",
+      "scoreJoueurA": 1,
+      "nomJoueurB": "Jun",
+      "idJoueurA": "ashwin",
+      "idJoueurB": "jun"
+    },
+    {
+      "_C": "PartieEnFile",
+      "idPartie": "3",
+      "scoreJoueurB": 0,
+      "nomJoueurA": "Élisabeth",
+      "scoreJoueurA": 8,
+      "nomJoueurB": "Dominic",
+      "idJoueurA": "élisabeth",
+      "idJoueurB": "dominic"
+    },
+    {
+      "_C": "PartieEnFile",
+      "idPartie": "4",
+      "scoreJoueurB": 2,
+      "nomJoueurA": "Alice",
+      "scoreJoueurA": 6,
+      "nomJoueurB": "Ichiro",
+      "idJoueurA": "alice",
+      "idJoueurB": "ichiro"
+    }
+  ],
+  "prochainId": 5,
+  "attrB": 10.0,
+  "attrA": false
+}
