@@ -16,6 +16,7 @@ public class VueJeu extends ViewFx {
 
     private boolean gauche = false;
     private boolean droite = false;
+    private boolean saut = false;
 
     @Override
     public void initialize() {
@@ -27,28 +28,20 @@ public class VueJeu extends ViewFx {
 
             if (evtFx.getCode().equals(KeyCode.A) || evtFx.getCode().equals(KeyCode.LEFT)) {
                 gauche = true;
-                Ntro.newEvent(EvtBougerJoueur.class)
-                        .setActionJoueur(ActionJoueur.RECULER)
-                        .trigger();
+                droite = false;
             }
             if (evtFx.getCode().equals(KeyCode.D) || evtFx.getCode().equals(KeyCode.RIGHT)) {
                 droite = true;
-                Ntro.newEvent(EvtBougerJoueur.class)
-                        .setActionJoueur(ActionJoueur.AVENCER)
-                        .trigger();
+                gauche = false;
             }
             if (evtFx.getCode().equals(KeyCode.W) || evtFx.getCode().equals(KeyCode.UP)) {
-                Ntro.newEvent(EvtBougerJoueur.class)
-                        .setActionJoueur(ActionJoueur.SAUTER)
-                        .trigger();
+                saut = true;
             }
-
             envoyerActions();
         });
         rootNode().addEventFilter(KeyEvent.KEY_RELEASED, evtFx -> {
             if (evtFx.getCode() == KeyCode.A ||
                     evtFx.getCode() == KeyCode.LEFT) {
-
                 gauche = false;
             }
             if (evtFx.getCode() == KeyCode.D ||
@@ -56,7 +49,12 @@ public class VueJeu extends ViewFx {
 
                 droite = false;
             }
-            if (!gauche && !droite) {
+            if (evtFx.getCode() == KeyCode.W ||
+                    evtFx.getCode() == KeyCode.UP) {
+
+                saut = false;
+            }
+            if (!gauche && !droite && !saut) {
                 Ntro.newEvent(EvtBougerJoueur.class)
                         .setActionJoueur(ActionJoueur.ARRETER)
                         .trigger();
@@ -67,23 +65,25 @@ public class VueJeu extends ViewFx {
     private void envoyerActions() {
 
         if (gauche) {
-
             Ntro.newEvent(EvtBougerJoueur.class)
                     .setActionJoueur(ActionJoueur.RECULER)
                     .trigger();
         }
 
         if (droite) {
-
             Ntro.newEvent(EvtBougerJoueur.class)
                     .setActionJoueur(ActionJoueur.AVENCER)
                     .trigger();
         }
 
         if (!gauche && !droite) {
-
             Ntro.newEvent(EvtBougerJoueur.class)
                     .setActionJoueur(ActionJoueur.ARRETER)
+                    .trigger();
+        }
+        if (saut) {
+            Ntro.newEvent(EvtBougerJoueur.class)
+                    .setActionJoueur(ActionJoueur.SAUTER)
                     .trigger();
         }
     }
