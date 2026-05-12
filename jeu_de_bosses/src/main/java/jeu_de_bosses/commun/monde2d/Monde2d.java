@@ -7,10 +7,12 @@ import jeu_de_bosses.commun.enums.ActionJoueur;
 public class Monde2d extends World2dFx {
 
     Joueur joueur = new Joueur();
+    Boss boss = new Boss();
 
     public Monde2d() {
         super();
         addObject2d("joueur", 2, joueur);
+        addObject2d("boss", 2, boss);
         addObject2d("terrain", 1, new Terrain2d());
     }
 
