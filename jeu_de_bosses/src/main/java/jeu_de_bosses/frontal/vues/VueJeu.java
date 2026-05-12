@@ -5,7 +5,7 @@ import ca.ntro.app.frontend.ViewFx;
 import javafx.fxml.FXML;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
-import jeu_de_bosses.commun.enums.ActionJoueur;
+import jeu_de_bosses.commun.enums.ActionJoueur;//
 import jeu_de_bosses.commun.monde2d.Monde2d;
 import jeu_de_bosses.frontal.controles.CanvasJeu;
 import jeu_de_bosses.frontal.evenements.EvtBougerJoueur;
@@ -13,6 +13,9 @@ import jeu_de_bosses.frontal.evenements.EvtBougerJoueur;
 public class VueJeu extends ViewFx {
     @FXML
     private CanvasJeu canvas;
+
+    private boolean gauche = false;
+    private boolean droite = false;
 
     @Override
     public void initialize() {
@@ -23,20 +26,66 @@ public class VueJeu extends ViewFx {
         rootNode().addEventFilter(KeyEvent.KEY_PRESSED, evtFx -> {
 
             if (evtFx.getCode().equals(KeyCode.A) || evtFx.getCode().equals(KeyCode.LEFT)) {
+                gauche = true;
                 Ntro.newEvent(EvtBougerJoueur.class)
                         .setActionJoueur(ActionJoueur.RECULER)
                         .trigger();
-            } else if (evtFx.getCode().equals(KeyCode.D) || evtFx.getCode().equals(KeyCode.RIGHT)) {
+            }
+            if (evtFx.getCode().equals(KeyCode.D) || evtFx.getCode().equals(KeyCode.RIGHT)) {
+                droite = true;
                 Ntro.newEvent(EvtBougerJoueur.class)
                         .setActionJoueur(ActionJoueur.AVENCER)
                         .trigger();
             }
+            if (evtFx.getCode().equals(KeyCode.W) || evtFx.getCode().equals(KeyCode.UP)) {
+                Ntro.newEvent(EvtBougerJoueur.class)
+                        .setActionJoueur(ActionJoueur.SAUTER)
+                        .trigger();
+            }
+
+            envoyerActions();
         });
         rootNode().addEventFilter(KeyEvent.KEY_RELEASED, evtFx -> {
+            if (evtFx.getCode() == KeyCode.A ||
+                    evtFx.getCode() == KeyCode.LEFT) {
+
+                gauche = false;
+            }
+            if (evtFx.getCode() == KeyCode.D ||
+                    evtFx.getCode() == KeyCode.RIGHT) {
+
+                droite = false;
+            }
+            if (!gauche && !droite) {
+                Ntro.newEvent(EvtBougerJoueur.class)
+                        .setActionJoueur(ActionJoueur.ARRETER)
+                        .trigger();
+            }
+        });
+    }
+
+    private void envoyerActions() {
+
+        if (gauche) {
+
+            Ntro.newEvent(EvtBougerJoueur.class)
+                    .setActionJoueur(ActionJoueur.RECULER)
+                    .trigger();
+        }
+
+        if (droite) {
+
+            Ntro.newEvent(EvtBougerJoueur.class)
+                    .setActionJoueur(ActionJoueur.AVENCER)
+                    .trigger();
+        }
+
+        if (!gauche && !droite) {
+
             Ntro.newEvent(EvtBougerJoueur.class)
                     .setActionJoueur(ActionJoueur.ARRETER)
                     .trigger();
-        });
+        }
     }
 
     public void dessinerMonde(Monde2d monde2d) {
