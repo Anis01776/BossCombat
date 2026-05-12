@@ -3,6 +3,7 @@ package jeu_de_bosses.commun.monde2d;
 import ca.ntro.app.fx.controls.World2dMouseEventFx;
 import ca.ntro.app.world2d.Object2dFx;
 import javafx.scene.image.Image;
+import javafx.scene.paint.Color;
 import jeu_de_bosses.commun.enums.ActionJoueur;//
 import javafx.scene.canvas.GraphicsContext;
 
@@ -21,8 +22,13 @@ public class Joueur extends Object2dFx {
         double y = getTopLeftY();
         Image imageHero = new Image(getClass().getResourceAsStream("/images/hero.png"));
         gc.drawImage(imageHero, x, y, getWidth(), getHeight());
-        System.out.println(
-                getClass().getResource("/images/hero.png"));
+        gc.setStroke(Color.RED);
+        gc.strokeRect(
+                getTopLeftX(),
+                getTopLeftY(),
+                getWidth(),
+                getHeight());
+
     }
 
     @Override
@@ -60,7 +66,6 @@ public class Joueur extends Object2dFx {
         if (atteintLimiteDroit() || atteintLimiteGauche()) {
             ajouterJoueur();
         }
-
     }
 
     public void verifieSol() {
@@ -103,6 +108,13 @@ public class Joueur extends Object2dFx {
                 setSpeedX(0);
                 break;
         }
+    }
+
+    public boolean collisionAvec(Boss boss) {
+        return getTopLeftX() < boss.getTopLeftX() + boss.getWidth() &&
+                getTopLeftX() + getWidth() > boss.getTopLeftX() &&
+                getTopLeftY() < boss.getTopLeftY() + boss.getHeight() &&
+                getTopLeftY() + getHeight() > boss.getTopLeftY();
     }
 
 }

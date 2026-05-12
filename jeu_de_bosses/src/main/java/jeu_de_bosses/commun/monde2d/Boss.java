@@ -4,6 +4,7 @@ import ca.ntro.app.fx.controls.World2dMouseEventFx;
 import ca.ntro.app.world2d.Object2dFx;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;
+import javafx.scene.paint.Color;
 
 public class Boss extends Object2dFx {
     private double pause;
@@ -20,6 +21,12 @@ public class Boss extends Object2dFx {
         double y = getTopLeftY();
         Image imageBoss = new Image(getClass().getResourceAsStream("/images/boss.png"));
         gc.drawImage(imageBoss, x, y, getWidth(), getHeight());
+        gc.setStroke(Color.RED);
+        gc.strokeRect(
+                getTopLeftX(),
+                getTopLeftY(),
+                getWidth(),
+                getHeight());
     }
 
     @Override

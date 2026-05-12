@@ -24,4 +24,14 @@ public class Monde2d extends World2dFx {
         joueur.bouger(actionJoueur);
     }
 
+    @Override
+    public void onTimePasses(double secondsElapsed) {
+
+        super.onTimePasses(secondsElapsed);
+
+        if (joueur.collisionAvec(boss)) {
+
+            System.out.println("Collision !");
+        }
+    }
 }
