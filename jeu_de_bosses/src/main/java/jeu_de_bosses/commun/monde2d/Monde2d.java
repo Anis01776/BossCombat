@@ -33,5 +33,9 @@ public class Monde2d extends World2dFx {
 
             System.out.println("Collision !");
         }
+        if (joueur.attaqueTouche(boss)) {
+
+            System.out.println("Boss touché !");
+        }
     }
 }

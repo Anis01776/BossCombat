@@ -11,8 +11,8 @@ public class Boss extends Object2dFx {
 
     public Boss() {
         super();
-        setWidth(60);
-        setHeight(60);
+        setWidth(40);
+        setHeight(40);
     }
 
     @Override

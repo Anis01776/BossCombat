@@ -9,6 +9,9 @@ import javafx.scene.canvas.GraphicsContext;
 
 public class Joueur extends Object2dFx {
     private boolean saute = false;
+    private boolean attaque = false;
+    private double tempsAttaque = 0;
+    private boolean regardeDroite = true;
 
     public Joueur() {
         super();
@@ -28,6 +31,27 @@ public class Joueur extends Object2dFx {
                 getTopLeftY(),
                 getWidth(),
                 getHeight());
+        if (attaque) {
+
+            double attaqueX;
+
+            if (regardeDroite) {
+
+                attaqueX = getTopLeftX() + getWidth();
+
+            } else {
+
+                attaqueX = getTopLeftX() - 40;
+            }
+
+            gc.setStroke(Color.ORANGE);
+
+            gc.strokeRect(
+                    attaqueX,
+                    getTopLeftY() + getHeight() / 2 - 10,
+                    40,
+                    20);
+        }
 
     }
 
@@ -66,6 +90,15 @@ public class Joueur extends Object2dFx {
         if (atteintLimiteDroit() || atteintLimiteGauche()) {
             ajouterJoueur();
         }
+        if (attaque) {
+
+            tempsAttaque -= secondsElapsed;
+
+            if (tempsAttaque <= 0) {
+
+                attaque = false;
+            }
+        }
     }
 
     public void verifieSol() {
@@ -94,9 +127,11 @@ public class Joueur extends Object2dFx {
         switch (actionJoueur) {
             case AVENCER:
                 setSpeedX(100);
+                regardeDroite = true;
                 break;
             case RECULER:
                 setSpeedX(-100);
+                regardeDroite = false;
                 break;
             case SAUTER:
                 if (!saute) {
@@ -107,6 +142,13 @@ public class Joueur extends Object2dFx {
             case ARRETER:
                 setSpeedX(0);
                 break;
+            case ATTAQUER:
+
+                attaque = true;
+
+                tempsAttaque = 0.2;
+
+                break;
         }
     }
 
@@ -115,6 +157,31 @@ public class Joueur extends Object2dFx {
                 getTopLeftX() + getWidth() > boss.getTopLeftX() &&
                 getTopLeftY() < boss.getTopLeftY() + boss.getHeight() &&
                 getTopLeftY() + getHeight() > boss.getTopLeftY();
+    }
+
+    public boolean attaqueTouche(Boss boss) {
+
+        if (!attaque)
+            return false;
+
+        double attaqueX;
+
+        if (regardeDroite) {
+
+            attaqueX = getTopLeftX() + getWidth();
+
+        } else {
+
+            attaqueX = getTopLeftX() - 40;
+        }
+        double attaqueY = getTopLeftY() + getHeight() / 2 - 10;
+        double attaqueWidth = 40;
+        double attaqueHeight = 20;
+
+        return attaqueX < boss.getTopLeftX() + boss.getWidth() &&
+                attaqueX + attaqueWidth > boss.getTopLeftX() &&
+                attaqueY < boss.getTopLeftY() + boss.getHeight() &&
+                attaqueY + attaqueHeight > boss.getTopLeftY();
     }
 
 }
