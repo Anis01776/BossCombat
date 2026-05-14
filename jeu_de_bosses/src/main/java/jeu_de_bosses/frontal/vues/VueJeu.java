@@ -63,7 +63,6 @@ public class VueJeu extends ViewFx {
                 premiereAttaque = 0;
                 System.out.println("relache");
             }
-
             if (!gauche && !droite && !saut) {
                 Ntro.newEvent(EvtBougerJoueur.class)
                         .setActionJoueur(ActionJoueur.ARRETER)
@@ -96,6 +95,7 @@ public class VueJeu extends ViewFx {
                     .setActionJoueur(ActionJoueur.SAUTER)
                     .trigger();
         }
+
         if (premiereAttaque == 1) {
             Ntro.newEvent(EvtBougerJoueur.class)
                     .setActionJoueur(ActionJoueur.ATTAQUER)

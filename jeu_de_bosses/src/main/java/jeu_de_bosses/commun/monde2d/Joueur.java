@@ -8,11 +8,14 @@ import jeu_de_bosses.commun.enums.ActionJoueur;//
 import javafx.scene.canvas.GraphicsContext;
 
 public class Joueur extends Object2dFx {
+    private int hp = 100;
+    private final int dmg = 10;
     private boolean saute = false;
     private boolean attaque = false;
     private double tempsAttaque = 0;
     private boolean regardeDroite = true;
     private double coolDownAttaque = 0;
+    private double invincible = 0;
 
     public Joueur() {
         super();
@@ -89,6 +92,11 @@ public class Joueur extends Object2dFx {
                 coolDownAttaque = 2;
             }
         }
+        if (estInvincible()) {
+            invincible -= secondsElapsed;
+        }else{
+            System.out.println("EstPlusInvincible");
+        }
         coolDownAttaque -= secondsElapsed;
     }
 
@@ -132,11 +140,11 @@ public class Joueur extends Object2dFx {
                 setSpeedX(0);
                 break;
             case ATTAQUER:
-             //   System.out.println("Space detected");
-             //   System.out.println("attaque = " + attaque);
-             //   System.out.println("coolDownAttaque = " + coolDownAttaque);
+                // System.out.println("Space detected");
+                // System.out.println("attaque = " + attaque);
+                // System.out.println("coolDownAttaque = " + coolDownAttaque);
                 if (!attaque && coolDownAttaque <= 0) {
-             //       System.out.println("can attack");
+                    // System.out.println("can attack");
                     attaque = true;
                     tempsAttaque = 0.2;
                 }
@@ -169,4 +177,27 @@ public class Joueur extends Object2dFx {
                 attaqueY + attaqueHeight > boss.getTopLeftY();
     }
 
+    public void reduireHpJoueur(int degat) {
+        hp -= degat;
+    }
+
+    public int getHp() {
+
+        return hp;
+    }
+
+    public int getDmg() {
+
+        return dmg;
+    }
+
+    public void joueurInvincible() {
+        invincible = 3;
+        System.out.println("Invincible");
+        System.out.println(hp);
+    }
+
+    public boolean estInvincible() {
+        return invincible > 0;
+    }
 }

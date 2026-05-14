@@ -8,6 +8,8 @@ import javafx.scene.paint.Color;
 
 public class Boss extends Object2dFx {
     private double pause;
+    private int hp = 100;
+    private int dmg = 10;
 
     public Boss() {
         super();
@@ -83,4 +85,15 @@ public class Boss extends Object2dFx {
         }
     }
 
+    public void reduireHpBoss(int degat) {
+        hp -= degat;
+    }
+
+    public int getHp() {
+        return hp;
+    }
+
+    public int getDMG() {
+        return dmg;
+    }
 }
