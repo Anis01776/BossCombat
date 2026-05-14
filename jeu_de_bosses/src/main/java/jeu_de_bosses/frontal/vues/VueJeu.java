@@ -40,7 +40,6 @@ public class VueJeu extends ViewFx {
             }
             if (evtFx.getCode().equals(KeyCode.SPACE)) {
                 premiereAttaque++;
-                System.out.println("attack");
             }
             envoyerActions();
         });
@@ -61,7 +60,6 @@ public class VueJeu extends ViewFx {
             }
             if (evtFx.getCode() == KeyCode.SPACE) {
                 premiereAttaque = 0;
-                System.out.println("relache");
             }
             if (!gauche && !droite && !saut) {
                 Ntro.newEvent(EvtBougerJoueur.class)

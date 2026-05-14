@@ -10,6 +10,7 @@ public class Boss extends Object2dFx {
     private double pause;
     private int hp = 100;
     private int dmg = 10;
+    private double invincible = 0;
 
     public Boss() {
         super();
@@ -56,6 +57,9 @@ public class Boss extends Object2dFx {
             ajouterBoss();
             mouvementBoss(secondsElapsed);
         }
+        if (estInvincible()) {
+            invincible -= secondsElapsed;
+        }
     }
 
     private boolean atteintLimiteDroit() {
@@ -95,5 +99,13 @@ public class Boss extends Object2dFx {
 
     public int getDMG() {
         return dmg;
+    }
+
+    public void bossInvincible() {
+        invincible = 5;
+    }
+
+    public boolean estInvincible() {
+        return invincible > 0;
     }
 }

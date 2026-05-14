@@ -94,8 +94,6 @@ public class Joueur extends Object2dFx {
         }
         if (estInvincible()) {
             invincible -= secondsElapsed;
-        }else{
-            System.out.println("EstPlusInvincible");
         }
         coolDownAttaque -= secondsElapsed;
     }
@@ -140,11 +138,7 @@ public class Joueur extends Object2dFx {
                 setSpeedX(0);
                 break;
             case ATTAQUER:
-                // System.out.println("Space detected");
-                // System.out.println("attaque = " + attaque);
-                // System.out.println("coolDownAttaque = " + coolDownAttaque);
                 if (!attaque && coolDownAttaque <= 0) {
-                    // System.out.println("can attack");
                     attaque = true;
                     tempsAttaque = 0.2;
                 }
@@ -193,8 +187,6 @@ public class Joueur extends Object2dFx {
 
     public void joueurInvincible() {
         invincible = 3;
-        System.out.println("Invincible");
-        System.out.println(hp);
     }
 
     public boolean estInvincible() {

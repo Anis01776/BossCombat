@@ -29,18 +29,21 @@ public class Monde2d extends World2dFx {
         super.onTimePasses(secondsElapsed);
 
         if (joueur.collisionAvec(boss)) {
-            // System.out.println("Collision !");
             if (!joueur.estInvincible()) {
                 joueur.reduireHpJoueur(boss.getDMG());
                 joueur.joueurInvincible();
+                System.out.println("joueur hp : " + joueur.getHp());
             }
             if (joueur.getHp() <= 0) {
                 removeObject2d("joueur");
             }
         }
         if (joueur.attaqueTouche(boss)) {
-            System.out.println("Boss touché !");
-            boss.reduireHpBoss(joueur.getDmg());
+            if (!boss.estInvincible()) {
+                boss.reduireHpBoss(joueur.getDmg());
+                boss.bossInvincible();
+                System.out.println("boss hp : " + boss.getHp());
+            }
             if (boss.getHp() <= 0) {
                 removeObject2d("boss");
             }
