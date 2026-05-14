@@ -12,6 +12,7 @@ public class Joueur extends Object2dFx {
     private boolean attaque = false;
     private double tempsAttaque = 0;
     private boolean regardeDroite = true;
+    private double coolDownAttaque = 0;
 
     public Joueur() {
         super();
@@ -32,27 +33,19 @@ public class Joueur extends Object2dFx {
                 getWidth(),
                 getHeight());
         if (attaque) {
-
             double attaqueX;
-
             if (regardeDroite) {
-
                 attaqueX = getTopLeftX() + getWidth();
-
             } else {
-
                 attaqueX = getTopLeftX() - 40;
             }
-
             gc.setStroke(Color.ORANGE);
-
             gc.strokeRect(
                     attaqueX,
                     getTopLeftY() + getHeight() / 2 - 10,
                     40,
                     20);
         }
-
     }
 
     @Override
@@ -86,27 +79,23 @@ public class Joueur extends Object2dFx {
         appliquerGravite(secondsElapsed);
         super.onTimePasses(secondsElapsed);
         verifieSol();
-
         if (atteintLimiteDroit() || atteintLimiteGauche()) {
             ajouterJoueur();
         }
         if (attaque) {
-
             tempsAttaque -= secondsElapsed;
-
             if (tempsAttaque <= 0) {
-
                 attaque = false;
+                coolDownAttaque = 2;
             }
         }
+        coolDownAttaque -= secondsElapsed;
     }
 
     public void verifieSol() {
         if (getTopLeftY() >= getWorldHeight() - getHeight()) {
             setTopLeftY(getWorldHeight() - getHeight());
-
             setSpeedY(0);
-
             saute = false;
         }
     }
@@ -143,11 +132,14 @@ public class Joueur extends Object2dFx {
                 setSpeedX(0);
                 break;
             case ATTAQUER:
-
-                attaque = true;
-
-                tempsAttaque = 0.2;
-
+                System.out.println("Space detected");
+                System.out.println("attaque = " + attaque);
+                System.out.println("coolDownAttaque = " + coolDownAttaque);
+                if (!attaque && coolDownAttaque <= 0) {
+                    System.out.println("can attack");
+                    attaque = true;
+                    tempsAttaque = 0.2;
+                }
                 break;
         }
     }
@@ -160,24 +152,17 @@ public class Joueur extends Object2dFx {
     }
 
     public boolean attaqueTouche(Boss boss) {
-
-        if (!attaque)
+        if (!attaque && coolDownAttaque <= 0)
             return false;
-
         double attaqueX;
-
         if (regardeDroite) {
-
             attaqueX = getTopLeftX() + getWidth();
-
         } else {
-
             attaqueX = getTopLeftX() - 40;
         }
         double attaqueY = getTopLeftY() + getHeight() / 2 - 10;
         double attaqueWidth = 40;
         double attaqueHeight = 20;
-
         return attaqueX < boss.getTopLeftX() + boss.getWidth() &&
                 attaqueX + attaqueWidth > boss.getTopLeftX() &&
                 attaqueY < boss.getTopLeftY() + boss.getHeight() &&

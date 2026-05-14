@@ -37,6 +37,11 @@ public class VueJeu extends ViewFx {
             if (evtFx.getCode().equals(KeyCode.W) || evtFx.getCode().equals(KeyCode.UP)) {
                 saut = true;
             }
+            if (evtFx.getCode().equals(KeyCode.SPACE)) {
+                Ntro.newEvent(EvtBougerJoueur.class)
+                        .setActionJoueur(ActionJoueur.ATTAQUER)
+                        .trigger();
+            }
             envoyerActions();
         });
         rootNode().addEventFilter(KeyEvent.KEY_RELEASED, evtFx -> {
