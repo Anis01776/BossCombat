@@ -14,6 +14,7 @@ public class Monde2d extends World2dFx {
         addObject2d("joueur", 2, joueur);
         addObject2d("boss", 2, boss);
         addObject2d("terrain", 1, new Terrain2d());
+        addObject2d("barreHp", 3, new BarreVie(joueur, boss));
     }
 
     @Override
