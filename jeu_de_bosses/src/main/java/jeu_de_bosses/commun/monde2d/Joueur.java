@@ -132,11 +132,11 @@ public class Joueur extends Object2dFx {
                 setSpeedX(0);
                 break;
             case ATTAQUER:
-                System.out.println("Space detected");
-                System.out.println("attaque = " + attaque);
-                System.out.println("coolDownAttaque = " + coolDownAttaque);
+             //   System.out.println("Space detected");
+             //   System.out.println("attaque = " + attaque);
+             //   System.out.println("coolDownAttaque = " + coolDownAttaque);
                 if (!attaque && coolDownAttaque <= 0) {
-                    System.out.println("can attack");
+             //       System.out.println("can attack");
                     attaque = true;
                     tempsAttaque = 0.2;
                 }

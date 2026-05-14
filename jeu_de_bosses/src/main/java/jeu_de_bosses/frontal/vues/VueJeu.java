@@ -17,6 +17,7 @@ public class VueJeu extends ViewFx {
     private boolean gauche = false;
     private boolean droite = false;
     private boolean saut = false;
+    private long premiereAttaque = 0;
 
     @Override
     public void initialize() {
@@ -38,9 +39,8 @@ public class VueJeu extends ViewFx {
                 saut = true;
             }
             if (evtFx.getCode().equals(KeyCode.SPACE)) {
-                Ntro.newEvent(EvtBougerJoueur.class)
-                        .setActionJoueur(ActionJoueur.ATTAQUER)
-                        .trigger();
+                premiereAttaque++;
+                System.out.println("attack");
             }
             envoyerActions();
         });
@@ -59,6 +59,11 @@ public class VueJeu extends ViewFx {
 
                 saut = false;
             }
+            if (evtFx.getCode() == KeyCode.SPACE) {
+                premiereAttaque = 0;
+                System.out.println("relache");
+            }
+
             if (!gauche && !droite && !saut) {
                 Ntro.newEvent(EvtBougerJoueur.class)
                         .setActionJoueur(ActionJoueur.ARRETER)
@@ -89,6 +94,11 @@ public class VueJeu extends ViewFx {
         if (saut) {
             Ntro.newEvent(EvtBougerJoueur.class)
                     .setActionJoueur(ActionJoueur.SAUTER)
+                    .trigger();
+        }
+        if (premiereAttaque == 1) {
+            Ntro.newEvent(EvtBougerJoueur.class)
+                    .setActionJoueur(ActionJoueur.ATTAQUER)
                     .trigger();
         }
     }

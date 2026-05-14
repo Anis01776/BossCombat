@@ -31,11 +31,11 @@ public class Monde2d extends World2dFx {
 
         if (joueur.collisionAvec(boss)) {
 
-            System.out.println("Collision !");
+           // System.out.println("Collision !");
         }
         if (joueur.attaqueTouche(boss)) {
 
-            System.out.println("Boss touché !");
+          //  System.out.println("Boss touché !");
         }
     }
 }
